@@ -1,0 +1,9 @@
+{
+  "status":"Supplement locked after core training timing logs, before reading any newly scored development or outer outcomes.",
+  "members":16,"steps":180,"sobol_pairs_per_member":4096,"teacher_weight":1.0,
+  "training":"Same joint objective as long, plus integral of squared CDF difference to previous retained posterior / 3.104. Teacher is built from archived patient-out-of-fold bases and fit-block-only two-coefficient CRPS recalibration. Deployment fit distills archived frozen coefficients on OOF inputs.",
+  "member_zero":"Original equal-patient weights; compare to long to isolate distillation.",
+  "others":"Bayesian patient bootstrap; one Exp(1) multiplier per patient, not per window; 16 fits per fold and final, shared initialization and Sobol grids.",
+  "aggregation":"Uniform joint mixture before report; member probabilities after report are proportional to member panel likelihoods. Value head uses averaged member model-implied information as a blind feature; its target is the actual ensemble posterior gain.",
+  "comparisons":["long_teacher vs long","ensemble_teacher vs long_teacher","ensemble_teacher vs retained"]
+}

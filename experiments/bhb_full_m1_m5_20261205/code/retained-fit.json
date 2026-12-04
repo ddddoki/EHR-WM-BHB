@@ -1,0 +1,48 @@
+{
+  "training": {
+    "patients": 102,
+    "targets": 104,
+    "windows": 147,
+    "rows": 147
+  },
+  "seeds": [
+    1204,
+    4921,
+    7351
+  ],
+  "coefficients": [
+    0.2206013934965214,
+    0.5520850258898271
+  ],
+  "folds": [
+    {
+      "fold": 0,
+      "held_patients": 35,
+      "coefficients": [
+        0.27710556316912316,
+        0.520533670443006
+      ]
+    },
+    {
+      "fold": 1,
+      "held_patients": 33,
+      "coefficients": [
+        0.0,
+        0.3944612329322748
+      ]
+    },
+    {
+      "fold": 2,
+      "held_patients": 34,
+      "coefficients": [
+        0.5052049496430802,
+        0.5161364641882887
+      ]
+    }
+  ],
+  "crossfit_selective_crps": 0.9970834209755272,
+  "crossfit_candidate_crps": 1.0028422525574179,
+  "protocol_sha256": "a9ef04b29f0bc6a8cd7e0a5c5293d969b68416496e0abb4004c5f6cc39271ec2",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "peak_allocated_mib": 16.85693359375
+}

@@ -1,0 +1,210 @@
+{
+  "seeds": [
+    {
+      "seed": 1204,
+      "gpu": "NVIDIA L20",
+      "timings": {
+        "M1": 39.02031109388918,
+        "retained_relabel": 16.02066681534052,
+        "static": 5.425670121796429,
+        "short": 4.376661914866418,
+        "long": 19.71147313993424,
+        "long_norisk": 18.512298872228712
+      },
+      "budgets": {
+        "retained_relabel": {
+          "seconds": 16.02066681534052,
+          "peak_MiB": 60.89501953125,
+          "label_mean": 0.05197339746296661,
+          "parameters": 0
+        },
+        "static": {
+          "seconds": 5.425670121796429,
+          "peak_MiB": 39.90087890625,
+          "label_mean": -0.04296527551624518,
+          "parameters": 9
+        },
+        "short": {
+          "seconds": 4.376661914866418,
+          "peak_MiB": 39.90771484375,
+          "label_mean": -0.04752435895365772,
+          "parameters": 13
+        },
+        "long": {
+          "seconds": 19.71147313993424,
+          "peak_MiB": 155.82373046875,
+          "label_mean": -0.057385722821446584,
+          "parameters": 13
+        },
+        "long_norisk": {
+          "seconds": 18.512298872228712,
+          "peak_MiB": 155.81201171875,
+          "label_mean": -0.034154019090028444,
+          "parameters": 13
+        }
+      },
+      "seconds": 105.23745342111215
+    },
+    {
+      "seed": 4921,
+      "gpu": "NVIDIA L20",
+      "timings": {
+        "M1": 38.57520957197994,
+        "retained_relabel": 16.026910779997706,
+        "static": 5.782404947094619,
+        "short": 4.835337897762656,
+        "long": 19.8906072890386,
+        "long_norisk": 19.30032858904451
+      },
+      "budgets": {
+        "retained_relabel": {
+          "seconds": 16.026910779997706,
+          "peak_MiB": 60.89501953125,
+          "label_mean": 0.0528098237503336,
+          "parameters": 0
+        },
+        "static": {
+          "seconds": 5.782404947094619,
+          "peak_MiB": 39.90087890625,
+          "label_mean": 0.05197406043187025,
+          "parameters": 9
+        },
+        "short": {
+          "seconds": 4.835337897762656,
+          "peak_MiB": 39.90771484375,
+          "label_mean": 0.05266531255104298,
+          "parameters": 13
+        },
+        "long": {
+          "seconds": 19.8906072890386,
+          "peak_MiB": 155.82373046875,
+          "label_mean": 0.05094152439757121,
+          "parameters": 13
+        },
+        "long_norisk": {
+          "seconds": 19.30032858904451,
+          "peak_MiB": 155.81201171875,
+          "label_mean": 0.05127495094196237,
+          "parameters": 13
+        }
+      },
+      "seconds": 107.02555730799213
+    },
+    {
+      "seed": 7351,
+      "gpu": "NVIDIA L20",
+      "timings": {
+        "M1": 38.55236422503367,
+        "retained_relabel": 16.021439380012453,
+        "static": 5.521557651925832,
+        "short": 4.358059319201857,
+        "long": 19.184336226899177,
+        "long_norisk": 20.768960582092404
+      },
+      "budgets": {
+        "retained_relabel": {
+          "seconds": 16.021439380012453,
+          "peak_MiB": 60.89501953125,
+          "label_mean": 0.0639309096833412,
+          "parameters": 0
+        },
+        "static": {
+          "seconds": 5.521557651925832,
+          "peak_MiB": 39.90087890625,
+          "label_mean": -0.011352081778480502,
+          "parameters": 9
+        },
+        "short": {
+          "seconds": 4.358059319201857,
+          "peak_MiB": 39.90771484375,
+          "label_mean": -0.024402372355907878,
+          "parameters": 13
+        },
+        "long": {
+          "seconds": 19.184336226899177,
+          "peak_MiB": 155.82373046875,
+          "label_mean": -0.028092522002180622,
+          "parameters": 13
+        },
+        "long_norisk": {
+          "seconds": 20.768960582092404,
+          "peak_MiB": 155.81201171875,
+          "label_mean": -0.006867040101240262,
+          "parameters": 13
+        }
+      },
+      "seconds": 107.00729354517534
+    }
+  ],
+  "ensembles": [
+    {
+      "seed": 1204,
+      "members": 16,
+      "seconds": 52.8044399661012,
+      "peak_MiB": 2035.2294921875
+    },
+    {
+      "seed": 4921,
+      "members": 16,
+      "seconds": 54.630717852152884,
+      "peak_MiB": 2035.2294921875
+    },
+    {
+      "seed": 7351,
+      "members": 16,
+      "seconds": 51.72342128586024,
+      "peak_MiB": 2035.2294921875
+    }
+  ],
+  "axis": [
+    {
+      "seed": 1204,
+      "gpu": "NVIDIA L20",
+      "timings": {
+        "short_fixed_axis": 8.917895210906863
+      },
+      "budgets": {
+        "short_fixed_axis": {
+          "seconds": 8.917895210906863,
+          "peak_MiB": 39.888671875,
+          "label_mean": -0.04528722519578732,
+          "parameters": 13
+        }
+      },
+      "seconds": 10.728636705316603
+    },
+    {
+      "seed": 4921,
+      "gpu": "NVIDIA L20",
+      "timings": {
+        "short_fixed_axis": 8.916528560221195
+      },
+      "budgets": {
+        "short_fixed_axis": {
+          "seconds": 8.916528560221195,
+          "peak_MiB": 39.888671875,
+          "label_mean": 0.05448891967425022,
+          "parameters": 13
+        }
+      },
+      "seconds": 10.728365434799343
+    },
+    {
+      "seed": 7351,
+      "gpu": "NVIDIA L20",
+      "timings": {
+        "short_fixed_axis": 8.916772179771215
+      },
+      "budgets": {
+        "short_fixed_axis": {
+          "seconds": 8.916772179771215,
+          "peak_MiB": 39.888671875,
+          "label_mean": -0.02220234606944074,
+          "parameters": 13
+        }
+      },
+      "seconds": 10.1450738129206
+    }
+  ],
+  "replay_max_error": 2.7755575615628914e-17
+}

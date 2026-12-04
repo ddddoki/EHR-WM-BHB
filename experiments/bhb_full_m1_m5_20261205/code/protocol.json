@@ -1,0 +1,11 @@
+{
+  "run":"bhb_full_m1_m5_20261205",
+  "seeds":[1204,4921,7351],
+  "reference":"retained selective + report innovation, commit f2f3480344bce3a6faf3886023a471e138f7f447",
+  "frozen_pretraining":"Reuse the original patient-specific fold checkpoints, including their 6090-window historical pretraining. No changes to the backbone.",
+  "models":{"retained_relabel":"original continuous forecast and new prospective value head","static":"joint head with time-invariant correction, 40 updates and 64 Sobol pairs","short":"same full M1-M5 architecture as long, 40 updates and 64 Sobol pairs","long":"primary, 180 updates and 4096 Sobol pairs","long_norisk":"same as long, omit the additional Brier loss"},
+  "M1":"A only: ridge-penalized level and log-scale correction to calibrated frozen blind law using sample count, last age, within-channel trends and time horizon; natural and masked views. B prior exactly pinned.",
+  "M2_M4":"Patient weights and BHB component marginal distributions fixed. Rotate panel displacement toward Na-Cl. Low-dimensional time-dependent conditional loadings, global panel location/scale. Train original-scale read CRPS / 3.104 + 0.4 standardized four-dimensional energy + 0.10 panel NLL + 0.45 Brier + 0.04 sum of squared head parameters. Long_norisk fixes Brier coefficient to zero. Static retains baseline time dependence, new correction constant.",
+  "M5":"Patient-exclusive realized CRPS improvement labels. Within each archived patient-exclusive backbone fold, two disjoint patient blocks alternate fit/label roles; this excludes each labeled patient from the entire label-producing joint fit. Refit deploying heads on all natural OOF predictions. Train blind-only ridge on gain with a frozen 0.25 penalty and locked training median. The frozen clinical-time query is used as in the original benchmarks.",
+  "evaluation":"Dev and previously used same-center outer. B1 all naturally absent or masked; B2-5 natural only. Equal patients/targets/windows, 3 seed score mean, 4000 patient paired resamples. Recompute comparator selectors on each relevant posterior. Primary long vs short/retained, positive means improvement. No selecting a winner from evaluation scores."
+}

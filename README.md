@@ -76,3 +76,9 @@ CircuITS 预测电解质与未来血酮的联合分布，EDDI 在报告揭示前
 [保留的报告分支五项同患者复评](experiments/bhb_innovation_five_20261204/results/实验报告.md) · [评分及基线排名](experiments/bhb_innovation_five_20261204/results/comparisons.csv)
 
 [M1–M5 改版设计与折外标签核查](experiments/bhb_m1_m5_design_20261204/results) · [旧 D4 与保留分支的收益标签对照](experiments/bhb_m1_m5_design_20261204/results/training_label_audit.json)
+
+## M1–M5 全流程与训练预算对照 · 2026-12-05
+
+三个种子比较短训练、长训练、报告分布蒸馏和 16 成员集成，并单独检验事前选报规则。在同一批患者上复评五项指标及读后 CRPS。
+
+[实验报告](experiments/bhb_full_m1_m5_20261205/results/实验报告.md) · [五项评分和配对区间](experiments/bhb_full_m1_m5_20261205/results) · [模型代码与运行说明](experiments/bhb_full_m1_m5_20261205/code)
