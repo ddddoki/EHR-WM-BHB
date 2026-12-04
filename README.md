@@ -82,3 +82,5 @@ CircuITS 预测电解质与未来血酮的联合分布，EDDI 在报告揭示前
 三个种子比较短训练、长训练、报告分布蒸馏和 16 成员集成，并单独检验事前选报规则。在同一批患者上复评五项指标及读后 CRPS。
 
 [实验报告](experiments/bhb_full_m1_m5_20261205/results/实验报告.md) · [五项评分和配对区间](experiments/bhb_full_m1_m5_20261205/results) · [模型代码与运行说明](experiments/bhb_full_m1_m5_20261205/code)
+
+[评测体系与七个基线的论文主指标](experiments/bhb_evaluation_endpoints_20261205/results/评测体系与基线主指标.md) · [同患者补评数据与固定预算曲线](experiments/bhb_evaluation_endpoints_20261205/results) · [冻结预测复评代码](experiments/bhb_evaluation_endpoints_20261205/code)
