@@ -2,6 +2,14 @@
 
 稀疏电子病历下的血 β-羟丁酸（BHB）概率预测实验。2026-12-04 的实验在 MIMIC-IV v3.1 固定第 0 折上，比较 GRU-D、NCDSSM-NL、GraFITi、多任务高斯过程和 HealthArc。
 
+## 扩大模型与化验预训练 · 2026-12-04
+
+比较 1.43 万与 156.7 万参数的历史事件 Transformer，以及固定 D4 方向在 0、10、20 轮化验预训练下的表现。沿用同一批验证患者和九项评测，提供三个训练种子的评分、同人配对区间与百万轨迹复核。
+
+- [实验报告与主表](experiments/bhb_large_pretrain_20261204/results/实验报告.md)
+- [九项评测数据](experiments/bhb_large_pretrain_20261204/results) · [完整数据包](experiments/bhb_large_pretrain_20261204/results/大模型九项评测数据.zip)
+- [模型与评分代码](experiments/bhb_large_pretrain_20261204/code)
+
 ## 九项评测 v2 · 2026-12-04
 
 在原蓝图上加入高血酮事件概率、区间覆盖、同人遮挡、真实双终点变化、面板预测和模拟稳定性评测。首轮使用已训练的模型，在相同验证患者上计算配对差。

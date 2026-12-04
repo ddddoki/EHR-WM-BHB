@@ -1,0 +1,109 @@
+{
+  "data": {
+    "train-A": {
+      "patients": 267,
+      "windows": 749,
+      "targets": 359,
+      "rows": 1096,
+      "max_events": 76,
+      "event_appearances": 11919,
+      "future_chemistry_labels": 0,
+      "rows_no_train_signal": 0
+    },
+    "train-B": {
+      "patients": 124,
+      "windows": 213,
+      "targets": 138,
+      "rows": 279,
+      "max_events": 72,
+      "event_appearances": 3698,
+      "future_chemistry_labels": 0,
+      "rows_no_train_signal": 0
+    },
+    "train-P": {
+      "patients": 590,
+      "windows": 6090,
+      "targets": 6090,
+      "rows": 6090,
+      "max_events": 82,
+      "event_appearances": 92892,
+      "future_chemistry_labels": 24003,
+      "rows_no_train_signal": 0
+    },
+    "inner_validation-A": {
+      "patients": 69,
+      "windows": 224,
+      "targets": 105,
+      "rows": 320,
+      "max_events": 44,
+      "event_appearances": 3457,
+      "future_chemistry_labels": 0,
+      "rows_no_train_signal": 0
+    },
+    "inner_validation-B": {
+      "patients": 28,
+      "windows": 54,
+      "targets": 38,
+      "rows": 70,
+      "max_events": 39,
+      "event_appearances": 700,
+      "future_chemistry_labels": 0,
+      "rows_no_train_signal": 0
+    },
+    "norm_mu": [
+      2.4430901890869356,
+      0.8290364931000916,
+      136.58496240601505,
+      100.65022421524664,
+      16.93643410852713
+    ],
+    "norm_sd": [
+      0.6731401635762712,
+      0.9931244045446369,
+      7.280362878675982,
+      8.946791097998338,
+      5.410926900271054
+    ]
+  },
+  "parameter_counts": {
+    "large": {
+      "width": 192,
+      "blocks": 4,
+      "total": 1567122,
+      "supervised": 1528334,
+      "pretraining": 1525828
+    },
+    "compact": {
+      "width": 32,
+      "blocks": 1,
+      "total": 14290,
+      "supervised": 12942,
+      "pretraining": 12516
+    }
+  },
+  "pretraining_epochs": [
+    0,
+    10,
+    20
+  ],
+  "seeds": [
+    1204,
+    4921,
+    7351
+  ],
+  "main_peak_GiB": 30.13403606414795,
+  "extended_peak_GiB": 37.64384984970093,
+  "eval_peak_GiB": 26.301366329193115,
+  "first_logged_time_Beijing": "2026-12-04T14:44:35+08:00",
+  "last_training_epoch_Beijing": "2026-12-04T15:02:18+08:00",
+  "logged_training_wall_minutes": 17.718342113494874,
+  "numerics": {
+    "analytic_V": 0.31634529150566953,
+    "estimated_V": 0.3156530843903938,
+    "uninformative_abs_V": 0.0,
+    "max_closed_form_crps_error": 2.220446049250313e-16,
+    "known_conditional_logmean": 0.56,
+    "known_conditional_logsd": 0.6,
+    "normalization": "CPU and GPU, double precision"
+  }
+}
