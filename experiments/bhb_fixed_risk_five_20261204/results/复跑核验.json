@@ -1,0 +1,28 @@
+{
+  "gpu": {
+    "gpu": "NVIDIA L20",
+    "archive_errors": {
+      "1204-A": 0.0,
+      "1204-B": 0.0,
+      "1204-policy": 2.5331974029541016e-07,
+      "4921-A": 0.0,
+      "4921-B": 0.0,
+      "4921-policy": 4.172325134277344e-07,
+      "7351-A": 0.0,
+      "7351-B": 0.0,
+      "7351-policy": 1.4901161193847656e-07
+    },
+    "coefficients": [
+      0.25,
+      0.75
+    ],
+    "fitted_parameters": 0
+  },
+  "archived_comparable_primary_rows": 33,
+  "maximum_primary_score_difference": 8.881784197001252e-16,
+  "patients_bootstrap": 4000,
+  "primary_rule": "paired; equal patients, then endpoints, then windows",
+  "threshold_mmol_L": 3,
+  "selected_on_prior_outer_results": true,
+  "protocol_sha256": "8e5ba64ff9c8d392acddea2d45e6e726800a98299ad33fafbe1a782dbf7e0e94"
+}

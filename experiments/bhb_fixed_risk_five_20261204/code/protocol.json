@@ -1,0 +1,25 @@
+{
+  "module": "Post-report binary risk readout, fixed linear probability pool; preserve selective BHB distribution, joint law and original blinded acquisition policy.",
+  "ncd_weight": 0.75,
+  "threshold_mmol_L": 3,
+  "selection": "Coefficient chosen after previous development and outer results; frozen for this replay. It is not patient-adaptive or newly fitted.",
+  "seeds": [
+    1204,
+    4921,
+    7351
+  ],
+  "primary": {
+    "B1": "task A all_mask (mask plus natural), blind CRPS, lower",
+    "B2": "task B natural, blind minus read CRPS, higher",
+    "B3": "task B natural, train-median main policy benefit over rate-matched random, higher",
+    "B4": "task B natural, separate post-report probability Brier, lower",
+    "B5": "task B natural, blind joint four-dimensional energy score, lower"
+  },
+  "comparators": "Official development role: original five external baselines where defined, CircuITS and EDDI extensions, each bench-specific internal specialist. Compare B3 policies with the same forecast and same scoring protocol. Reused outer role: NCDSSM-NL on B1/B2/B4/B5, MTGP on B3 and B5; report comparator scope separately.",
+  "inference": "Equal patients, targets within patients and windows within targets; seed-specific scoring then averaged. 4000 paired patient bootstrap draws. B3 recomputes rate-matched gain per resample.",
+  "secondary": [
+    "post-report CRPS",
+    "original selective vs separate risk Brier"
+  ],
+  "scope": "Internal MIMIC-IV fold 0, no new independent test set."
+}

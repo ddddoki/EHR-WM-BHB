@@ -1,0 +1,16 @@
+﻿split,rule,read_rate
+dev,selective + risk readout,0.5688888888888889
+dev,MTGP,0.4466666666666666
+dev,EDDI,0.6511111111111112
+dev,random,0.5
+dev,s3,0.6088888888888889
+dev,internal_value,0.7911111111111112
+dev,CircuITS,0.4022222222222222
+dev,short_horizon,0.33333333333333326
+outer,selective + risk readout,0.5333333333333333
+outer,MTGP,0.4555555555555555
+outer,EDDI,0.4944444444444444
+outer,random,0.5
+outer,s3,0.44074074074074066
+outer,CircuITS,0.47222222222222215
+outer,short_horizon,0.47222222222222215

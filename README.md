@@ -66,3 +66,5 @@ CircuITS 预测电解质与未来血酮的联合分布，EDDI 在报告揭示前
 [固定 50:50 血酮融合的外层留出评价](experiments/bhb_equal_pool_holdout_20261204/results/实验报告.md) · [配对评分与数据包](experiments/bhb_equal_pool_holdout_20261204/results/留出集汇总数据.zip)
 
 [患者化验决定的高血酮概率权重与五档固定对照](experiments/bhb_history_risk_gate_20261204/results/实验报告.md) · [配对评分与数据包](experiments/bhb_history_risk_gate_20261204/results/风险分支汇总数据.zip)
+
+[固定风险读出模块在五项评测中的同人对照](experiments/bhb_fixed_risk_five_20261204/results/实验报告.md) · [配对评分与数据包](experiments/bhb_fixed_risk_five_20261204/results/五项复评汇总数据.zip)
