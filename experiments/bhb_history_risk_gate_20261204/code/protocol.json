@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-04",
+  "population": "Task B, naturally no BHB over 72 hours, same previously confirmed training, development and outer patient groups",
+  "distribution": "Return the archived selective read distribution verbatim. All CRPS values are for this distribution. The risk branch is a separate classifier for measured BHB >= 3 mmol/L.",
+  "risk": "p = (1-w)*p_selective + w*p_NCDSSM-NL, both after the same report. w = sigmoid(b0+z @ beta).",
+  "features": [
+    "report bicarbonate",
+    "report sodium minus chloride minus bicarbonate",
+    "last available historical log glucose",
+    "report bicarbonate minus latest available historical bicarbonate",
+    "log1p(count distinct historical result-return times)",
+    "historical glucose present",
+    "historical bicarbonate present"
+  ],
+  "normalization": "Patient/endpoint/window-weighted training means and standard deviations with a 0.25 floor; missing numeric values mapped to their training mean. Clip z to [-3,3]. Features restricted to the cutoff history and the returned panel; no endpoint time or patient ID.",
+  "training": "Fit shared gate across 3 frozen selective seeds using original patient-out-of-fold source probabilities in the 102 training patients. Minimize per-seed patient-equal mean Brier + 0.0025*intercept^2 + 0.005*sum(slopes^2). No validation parameter choice. Constant intercept-only comparator has the same intercept penalty.",
+  "fixed_ncd_weights": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "evaluation": "25 development patients and 30 previously accessed outer patients separately. Primary contrasts dynamic vs direct NCDSSM-NL and vs fixed 0.5 in outer; additionally all fixed weights and trained scalar. All compared on common cases. Marginal percentile CIs, 4000 paired patient bootstrap replicates, seed 20261204; patient equal, endpoint equal within patient, then windows equal within endpoint. Seed scores averaged before patient resampling. No new confirmatory holdout.",
+  "secondary": [
+    "patient-weighted NCD weight distribution (10th/50th/90th percentile and mean)",
+    "patient-weighted absolute deviation of separate risk from selective tail",
+    "risk Brier split by true event"
+  ],
+  "parent": "420644719cc5abd266d09ed508b418c1a920be32"
+}

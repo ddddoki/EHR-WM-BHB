@@ -1,0 +1,15 @@
+{
+  "frozen_gate_sha256": "1aa86d764a6eccd1874a8eb5b625ff6b12c1da010f73eafd6084291f1a937a5b",
+  "train_pretraining_patients": 590,
+  "overlap_train_dev": 0,
+  "overlap_train_outer": 0,
+  "overlap_dev_outer": 0,
+  "development": {
+    "per_row_crps_change": 0.0,
+    "archive_score_max_error": 1.1102230246251565e-16
+  },
+  "outer_reused": {
+    "per_row_crps_change": 0.0,
+    "archive_score_max_error": 0.0
+  }
+}
