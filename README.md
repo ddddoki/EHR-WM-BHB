@@ -90,3 +90,7 @@ CircuITS 预测电解质与未来血酮的联合分布，EDDI 在报告揭示前
 三种子在开发与已用外层患者上比较读后 CRPS、五个 bench、七种外部方法及固定读取预算。
 
 [实验报告](experiments/bhb_six_revision_20261205/results/实验报告.md) · [主模型与全部外部对照](experiments/bhb_six_revision_20261205/results/main_vs_baselines.csv) · [五个专用模型的前后比较](experiments/bhb_six_revision_20261205/results/specialists.csv) · [冻结协议与代码](experiments/bhb_six_revision_20261205/code)
+
+## 冻结主模型上的五种任务模块 · 2026-12-05
+
+每项单独启用，逐窗验证零强度回到主模型，报告两个已用队列的患者配对差。[模型与结果](experiments/bhb_parent_addons_20261205/results/实验报告.md) · [配对区间](experiments/bhb_parent_addons_20261205/results/paired.csv) · [训练协议](experiments/bhb_parent_addons_20261205/code/protocol.json)
