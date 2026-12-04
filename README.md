@@ -2,6 +2,13 @@
 
 稀疏电子病历下的血 β-羟丁酸（BHB）概率预测实验。2026-12-04 的实验在 MIMIC-IV v3.1 固定第 0 折上，比较 GRU-D、NCDSSM-NL、GraFITi、多任务高斯过程和 HealthArc。
 
+## CircuITS 与 EDDI 面板级适配 · 2026-12-04
+
+CircuITS 预测电解质与未来血酮的联合分布，EDDI 在报告揭示前估计其信息价值。五项评测沿用同一患者分折和三个训练种子。
+
+- [实验报告](experiments/bhb_circuits_eddi_20261204/results/实验报告.md) · [14 张汇总表与训练配置](experiments/bhb_circuits_eddi_20261204/results) · [完整数据包](experiments/bhb_circuits_eddi_20261204/results/两基线评测数据.zip)
+- [6 个复现脚本](experiments/bhb_circuits_eddi_20261204/code)。评分和打包脚本使用原研究工作区的目录结构、获授权的病例分折和冻结预测。
+
 ## 扩大模型与化验预训练 · 2026-12-04
 
 比较 1.43 万与 156.7 万参数的历史事件 Transformer，以及固定 D4 方向在 0、10、20 轮化验预训练下的表现。沿用同一批验证患者和九项评测，提供三个训练种子的评分、同人配对区间与百万轨迹复核。
