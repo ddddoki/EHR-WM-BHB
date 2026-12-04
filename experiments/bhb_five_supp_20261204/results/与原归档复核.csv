@@ -1,0 +1,5 @@
+﻿model,task,training_patients,heldout_training_rows,evaluation_rows,max_abs_crps,max_abs_mae,max_abs_width,max_abs_coverage
+GraFITi,A,267,1096,320,0.00794380619213797,0.02522413864929618,0.14889961062708768,0.0
+HealthArc,A,267,1096,320,0.0,0.0,0.0,0.0
+GraFITi,B,124,558,140,1.3368293627635808e-07,3.191418878056851e-07,1.6839313232708264e-06,0.0
+HealthArc,B,124,558,140,0.0,0.0,0.0,0.0

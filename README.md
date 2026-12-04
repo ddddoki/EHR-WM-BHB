@@ -8,6 +8,7 @@
 
 - [九项 Bench 的定义与评分规则](experiments/bhb_multibench_v2_20261204/results/评测方案.md)
 - [首轮结果与模型对照](experiments/bhb_multibench_v2_20261204/results/首轮评分.md)
+- [五个基线补评报告](experiments/bhb_five_supp_20261204/results/补充实验报告.md) · [11 张汇总表及数据包](experiments/bhb_five_supp_20261204/results)
 - [汇总数据和图表](experiments/bhb_multibench_v2_20261204/results)
 
 ## 世界模型蓝图实验 · 2026-12-04
