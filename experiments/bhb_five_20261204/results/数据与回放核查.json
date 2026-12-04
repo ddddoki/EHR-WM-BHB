@@ -1,0 +1,16 @@
+{
+  "verified_train_counts": [
+    267,
+    749,
+    359
+  ],
+  "verified_panel_validation_counts": [
+    28,
+    54,
+    38
+  ],
+  "train_matched_replay_rows": 279,
+  "inner_matched_replay_rows": 70,
+  "gp_conditional_variance_independent_of_panel_values": true,
+  "graph_max_change_log_point_forecast_natural_when_panel_values_perturbed": 0.0
+}

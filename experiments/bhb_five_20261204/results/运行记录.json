@@ -1,0 +1,27 @@
+{
+  "training_seed": 1204,
+  "bootstrap_samples": 4000,
+  "fold": 0,
+  "train_patients_sha256": "68025a9507a144928592a7198be10584bdf3b309cd1a18a915724cb0a133a575",
+  "verified_case_bundle_sha256": "66cb7838d92a3160bb4e1185262c6ce0e302fdbbef55564c5583dfda316ad8f7",
+  "grafiti_git": "698060bb0e9385d79eaf41b7981a05390725a1e5",
+  "healtharc_reference": "https://arxiv.org/abs/2611.39583",
+  "healtharc_encoder": "Qwen/Qwen3-Embedding-4B",
+  "modelscope_sha256": {
+    "model-00001-of-00002.safetensors": "e70bfe3c970523fb7ef4eddffed2254ce3f1e7150c3de2af4342de129dd756f8",
+    "model-00002-of-00002.safetensors": "ed1b87c8e9eb7e535a1a155e4fd00d9f4dba80e58a6db48a4c9f82cede7079c1"
+  },
+  "source_sha256": {
+    "audit.py": "570c61e659bde98d75a6a2580f68ff240bdaffa577e825fbe6032c43073e4a3c",
+    "cohort.py": "6347dfd37b2afb37b2ffe1e9ded9fdf3ca0434c8174e10f69c20a3ccf308e637",
+    "figure.py": "d1700812806d5be6141028f5b3b109dc53311b9b7a9cf6f1e79155101c71763a",
+    "health.py": "5868c46aa8e6f5acef6414d01313d7340f0d308b8c70a34fc3f26f3db52e426a",
+    "models5.py": "e045f385f7c5cf554bad43f89f02d66fd415658d4890460ae1501b93ba113868",
+    "point_metrics.py": "b9d46a189575449c37fae1d98a0bfe2458e15ee8d6fb198a4f5aca44cf7dfbcd",
+    "report.py": "d76d05001327ea6751d0fe14481edd8d8258283158aa7240a505fb15287371f5",
+    "staged_stats.py": "70c669f6e3a07c9b39d671c15df2731ffc25d7ff908625a13751f6db9271cd28",
+    "train.py": "2f5846610b9bf8b11e4cfcfa42a5a8f66e9c91f70f732699f0887f01edb33d47"
+  },
+  "clinical_validation_used_for_fitting": false,
+  "clinical_validation_previously_used_for_development": true
+}
