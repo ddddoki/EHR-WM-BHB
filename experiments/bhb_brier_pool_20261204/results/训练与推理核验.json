@@ -1,0 +1,71 @@
+{
+  "fit": {
+    "ncd_weight": 0.0,
+    "beta_a": 1.117905632747595,
+    "beta_b": 1.2675672366489352,
+    "beta_c": 0.11818544984219012,
+    "natural_patients": 102,
+    "natural_windows": 147,
+    "natural_views": 147,
+    "distinct_targets": 104,
+    "high_targets": 32,
+    "folds": [
+      {
+        "fold": 0,
+        "training_patients": 67,
+        "excluded_patients": 35,
+        "weight": 0.0
+      },
+      {
+        "fold": 1,
+        "training_patients": 69,
+        "excluded_patients": 33,
+        "weight": 0.0
+      },
+      {
+        "fold": 2,
+        "training_patients": 68,
+        "excluded_patients": 34,
+        "weight": 0.0
+      }
+    ],
+    "weighting": "equal patients, then targets, then repeated observations",
+    "base_train_patients": 124,
+    "base_train_views": 279
+  },
+  "reference_replay": {
+    "prob": 0.0,
+    "brier": 0.0,
+    "crps": 3.370429033644484e-07
+  },
+  "tail_match_error": 1.1102230246251565e-16,
+  "live_distribution_error": 0.0,
+  "train_eval_overlap_patients": 0,
+  "head_sha256": "397bac817c6109fa0dc24aba8a96d4148f4ffa1bf5b73df3606385975b531fbb",
+  "crossfit": [
+    {
+      "fold": 0,
+      "fit_patients": 82,
+      "excluded_patients": 42,
+      "excluded_views": 95,
+      "seconds": 581.8674111366272,
+      "blind_replay_max_error": 1.7881393432617188e-07
+    },
+    {
+      "fold": 1,
+      "fit_patients": 83,
+      "excluded_patients": 41,
+      "excluded_views": 94,
+      "seconds": 597.3673312664032,
+      "blind_replay_max_error": 2.384185791015625e-07
+    },
+    {
+      "fold": 2,
+      "fit_patients": 83,
+      "excluded_patients": 41,
+      "excluded_views": 90,
+      "seconds": 691.7827520370483,
+      "blind_replay_max_error": 0.0
+    }
+  ]
+}
