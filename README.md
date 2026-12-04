@@ -74,3 +74,5 @@ CircuITS 预测电解质与未来血酮的联合分布，EDDI 在报告揭示前
 [固定读前校准的电解质报告更新分支：B2 与读后 CRPS](experiments/bhb_report_innovation_20261204/results/实验报告.md) · [配对结果](experiments/bhb_report_innovation_20261204/results/paired.csv)
 
 [保留的报告分支五项同患者复评](experiments/bhb_innovation_five_20261204/results/实验报告.md) · [评分及基线排名](experiments/bhb_innovation_five_20261204/results/comparisons.csv)
+
+[M1–M5 改版设计与折外标签核查](experiments/bhb_m1_m5_design_20261204/results) · [旧 D4 与保留分支的收益标签对照](experiments/bhb_m1_m5_design_20261204/results/training_label_audit.json)

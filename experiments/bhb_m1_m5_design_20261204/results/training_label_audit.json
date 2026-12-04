@@ -1,0 +1,21 @@
+{
+  "patients": 102,
+  "windows": 147,
+  "distinct_targets": 104,
+  "seeds": [
+    1204,
+    4921,
+    7351
+  ],
+  "old_gain": 0.08458437400332898,
+  "retained_gain": 0.06790257924736832,
+  "opposite_windows": 41,
+  "patient_weighted_opposite": 0.272875816993464,
+  "opposite_both_abs_gt_001": 22,
+  "patient_weighted_pearson": 0.5608884440190577,
+  "per_seed_correlations": [
+    0.4495663177882067,
+    0.592539789354674,
+    0.6236970476168024
+  ]
+}
