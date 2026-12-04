@@ -37,3 +37,7 @@
 `*-A.json` 记录截止时刻预测，使用 267 名训练患者的 749 个窗口、69 名验证患者。`*-B.json` 记录中间电解质报告的盲预测与揭示后预测，使用 124 名训练患者、28 名验证患者。CRPS 以 mmol/L 计，越低越好。报告收益为同一患者的盲预测 CRPS 减去读后 CRPS。
 
 仓库保存患者等权的汇总统计。重新训练需要获授权的 MIMIC-IV 数据、原项目的分折和回放工具、第三方模型依赖。运行记录含分折和源码校验值。
+
+## 电解质报告更新模块 · 2026-12-04
+
+[九项实验评分及配对结果](experiments/bhb_modular_report_20261204/results/实验报告.md) · [聚合数据](experiments/bhb_modular_report_20261204/results/模块改进九项评测.zip) · [模型代码](experiments/bhb_modular_report_20261204/code)
