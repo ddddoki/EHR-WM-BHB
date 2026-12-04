@@ -62,3 +62,5 @@ CircuITS 预测电解质与未来血酮的联合分布，EDDI 在报告揭示前
 [稀疏血酮读报告修正的两项患者等权实验](experiments/bhb_report_risk_20261204/results/实验报告.md) · [配对评分与数据包](experiments/bhb_report_risk_20261204/results/报告读出实验聚合数据.zip)
 
 [稀疏血酮风险读出与标准 Brier 评分](experiments/bhb_brier_pool_20261204/results/实验报告.md) · [配对评分与数据包](experiments/bhb_brier_pool_20261204/results/高血酮风险池聚合数据.zip)
+
+[固定 50:50 血酮融合的外层留出评价](experiments/bhb_equal_pool_holdout_20261204/results/实验报告.md) · [配对评分与数据包](experiments/bhb_equal_pool_holdout_20261204/results/留出集汇总数据.zip)

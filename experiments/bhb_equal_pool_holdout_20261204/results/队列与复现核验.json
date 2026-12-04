@@ -1,0 +1,53 @@
+{
+  "patients": 30,
+  "windows": 47,
+  "endpoints": 31,
+  "high_endpoints": 7,
+  "high_patients": 7,
+  "inner_validation_patients": 148,
+  "outer_inner_overlap": 0,
+  "fold_role": "outer_evaluation",
+  "fold_assignment_sha256": "1f009b61c3e597ef759a2fcaca6821ec8398263bd68037ffb49a8d1e707616bd",
+  "canonical_records_sha256": "535475ed0201b7f68de5043bed000657c9c5e411a162419254540224b2f95808",
+  "ncd_dev_crps_max_abs_error": {
+    "blind": 2.763471194100475e-07,
+    "read": 3.370429033644484e-07
+  },
+  "inputs": {
+    "dev_natural_rows_verified": 38,
+    "pretraining_patients": 590,
+    "outer_fold_patients": 184,
+    "pretraining_overlap": 0,
+    "dev_tensor_and_ncd_row_check": "exact",
+    "ncd_checkpoint_sha256": "20d722709ab7172c5b8317dc81116cedecd5b562f22fa23894615eb49f72b76e",
+    "protocol_sha256": "8d1ae25045ccc69ef614ebc562ac97fd2f85731a639bfb2895af63e2e61202c0",
+    "batch_sha256": "ec83b3cafea842a7c313c2f27dfe4f659cc10e718a142c982dbbb682d37b1410"
+  },
+  "predictions": {
+    "seeds": [
+      {
+        "seed": 1204,
+        "backbone_sha256": "74bd883ec5374a00a0c7b3affa9f633b65c16be6d4c3415459c9259c55db8800",
+        "head_sha256": "d3b02671ae8e320c69beaa9cb2de9325cac6c3e7ca73fac78b04181c9f9316c5",
+        "development_max_abs_error": 0.0,
+        "output_sha256": "32bc66432fc7aa9232f5f3b2ded46801c714074811aed629cb58a2afbf3bd98b"
+      },
+      {
+        "seed": 4921,
+        "backbone_sha256": "26297e76885e935d062f0e67a88fbe708c557814b356a245d17472a1d15ec389",
+        "head_sha256": "1e1c54c8236b80408870ffdcba9a88dea8c345d8f841eabcd6bd653b9e349338",
+        "development_max_abs_error": 0.0,
+        "output_sha256": "04c42e9cf114147f4724818405847af0a39c3ba3aecc64c5fbb84e41fa13f18f"
+      },
+      {
+        "seed": 7351,
+        "backbone_sha256": "e7190086c6ffcb8fcb41d3f220a1cb85805081f65afb9668cd13377c6ecb6d5a",
+        "head_sha256": "950c4767226837130909c7bac915bd5546ffc6d385081c92d9b7ecd8565b7dd1",
+        "development_max_abs_error": 0.0,
+        "output_sha256": "14fbd6c566a5b50d5c08c8f3b285ae960c45e8117c169719031c0e5567a813f2"
+      }
+    ],
+    "gpu": "NVIDIA L20",
+    "batch_sha256": "ec83b3cafea842a7c313c2f27dfe4f659cc10e718a142c982dbbb682d37b1410"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-04",
+  "population": "Official MIMIC-IV expanded fold 0 outer_evaluation, naturally no BHB over 72 h, task B. Existing build_cases() selects first complete electrolyte panel and first later measured positive uncensored BHB on a separate draw within the original 12 h window.",
+  "selection": "Fixed before scoring. No fitting, threshold selection, seed selection or exclusions based on results.",
+  "pool": "Post-report CDF = 0.5 selective + 0.5 direct NCDSSM-NL",
+  "references": [
+    "selective",
+    "NCDSSM-NL"
+  ],
+  "seeds": [
+    1204,
+    4921,
+    7351
+  ],
+  "metrics": [
+    "analytic lognormal-mixture CRPS on mmol/L",
+    "Brier for BHB >= 3 mmol/L"
+  ],
+  "aggregation": "Compute scores per window and seed, average seeds, then windows within endpoint, endpoints within patient, patients equally.",
+  "comparison": "Reference minus equal_pool. Positive favors fusion. 4000 paired patient bootstrap replicates, percentile 95% CI, RNG 20261204. Marginal CIs, no adjustment. Report all four comparisons.",
+  "source_revisions": [
+    "13dedfe68a379289d65f32b7043d667c3cad1b03",
+    "baf0e4e384e754351ad54cf3c70b4b62044beec4"
+  ]
+}
