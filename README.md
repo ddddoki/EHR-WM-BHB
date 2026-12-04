@@ -41,3 +41,7 @@
 ## 电解质报告更新模块 · 2026-12-04
 
 [九项实验评分及配对结果](experiments/bhb_modular_report_20261204/results/实验报告.md) · [聚合数据](experiments/bhb_modular_report_20261204/results/模块改进九项评测.zip) · [模型代码](experiments/bhb_modular_report_20261204/code)
+
+## 稀疏 EHR 患者加权分支 · 2026-12-04
+
+[五项实验评分及配对结果](experiments/bhb_sparse_routing5_20261204/results/实验报告.md) · [聚合数据](experiments/bhb_sparse_routing5_20261204/results/五项评测数据.zip) · [模型代码](experiments/bhb_sparse_routing5_20261204/code)
