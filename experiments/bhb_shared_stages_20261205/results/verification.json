@@ -1,0 +1,52 @@
+{
+  "parent_cells": 14,
+  "max_error": 0.0,
+  "draws": 4000,
+  "seeds": [
+    {
+      "seed": 1204,
+      "seconds": 72.92590890964493,
+      "peak_mib": 8071.4853515625,
+      "parent_sha256": "81cc1bcc81a3f8bdf4a0279c685baafd1aa7eb7e15130e7f65e5ca8e3e38e0e8",
+      "sha256": "56f8ed9090fd4076f2caf9e233263af3a8369a104f7a890155b602af34bb73a0",
+      "policy_fractions": {
+        "3": 0.1944405946609264,
+        "4": 0.1545101349703047,
+        "5": 0.17114245878012574
+      },
+      "gpu": "NVIDIA L20",
+      "train_A": 841,
+      "train_B": 147
+    },
+    {
+      "seed": 4921,
+      "seconds": 85.4883851679042,
+      "peak_mib": 8071.4853515625,
+      "parent_sha256": "c256121777bc6091e8d49dff68b1d1a369a98946e12418cfcc2b02c3715dc95d",
+      "sha256": "09d57be6d9d84e0c507a3fa8941c0a25f845e49bb237a92d56892823ac7fa514",
+      "policy_fractions": {
+        "3": 0.09586241501060674,
+        "4": 0.10397909332017319,
+        "5": 0.1022731678315652
+      },
+      "gpu": "NVIDIA L20",
+      "train_A": 841,
+      "train_B": 147
+    },
+    {
+      "seed": 7351,
+      "seconds": 75.06220098817721,
+      "peak_mib": 8071.4853515625,
+      "parent_sha256": "f5dfa0e17dbcbf842dc16df8b8f9248911c6ba01b88208b7ab1fbb6c7bbb98ac",
+      "sha256": "d4cb14c79ca20e8e25e07c3ecda0bc209a05c52ef3bee4f1083fa5a109493f80",
+      "policy_fractions": {
+        "3": 0.18054612394875472,
+        "4": 0.17822595538118455,
+        "5": 0.1708709459234361
+      },
+      "gpu": "NVIDIA L20",
+      "train_A": 841,
+      "train_B": 147
+    }
+  ]
+}

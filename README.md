@@ -94,3 +94,7 @@ CircuITS 预测电解质与未来血酮的联合分布，EDDI 在报告揭示前
 ## 冻结主模型上的五种任务模块 · 2026-12-05
 
 每项单独启用，逐窗验证零强度回到主模型，报告两个已用队列的患者配对差。[模型与结果](experiments/bhb_parent_addons_20261205/results/实验报告.md) · [配对区间](experiments/bhb_parent_addons_20261205/results/paired.csv) · [训练协议](experiments/bhb_parent_addons_20261205/code/protocol.json)
+
+## 分阶段共享主模型 · 2026-12-05
+
+[五阶段模型与基线对照](experiments/bhb_shared_stages_20261205/results/实验报告.md) · [患者配对增益](experiments/bhb_shared_stages_20261205/results/paired.csv)
