@@ -45,3 +45,7 @@
 ## 稀疏 EHR 患者加权分支 · 2026-12-04
 
 [五项实验评分及配对结果](experiments/bhb_sparse_routing5_20261204/results/实验报告.md) · [聚合数据](experiments/bhb_sparse_routing5_20261204/results/五项评测数据.zip) · [模型代码](experiments/bhb_sparse_routing5_20261204/code)
+
+## 稀疏血酮预测的读出层修订 · 2026-12-04
+
+[实验报告](experiments/bhb_sparse_readout_20261204/results/实验报告.md) · [患者等权聚合评分](experiments/bhb_sparse_readout_20261204/results/血酮读出改进数据.zip) · [模型与推理代码](experiments/bhb_sparse_readout_20261204/code)
