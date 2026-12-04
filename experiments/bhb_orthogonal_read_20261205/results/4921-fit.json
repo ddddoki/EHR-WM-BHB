@@ -1,0 +1,18 @@
+{
+  "seed": 4921,
+  "patients": 102,
+  "targets": 104,
+  "windows": 147,
+  "steps": 180,
+  "coefficients": [
+    -0.1071987957941499,
+    0.047529517610696397,
+    -0.031725501179196904
+  ],
+  "seconds": 6.532851271796972,
+  "gpu": "NVIDIA L20",
+  "peak_mib": 143.23974609375,
+  "checkpoint_sha256": "45193a4062fa975ee4eeaa8a4c046dd8534247da7ad5a1edb470373e3808893a",
+  "protocol_sha256": "2e33eb1910f9f57a6b90bd8567c4a05afba613ec48251bb595948b6b8582c668",
+  "independent_validation_started": false
+}

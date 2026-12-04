@@ -1,0 +1,88 @@
+{
+  "replayed": 90,
+  "max_error": 6.661338147750939e-16,
+  "patient_bootstraps": 4000,
+  "runs": [
+    {
+      "seed": 1204,
+      "seconds": 29.102239762898535,
+      "device": "NVIDIA L20",
+      "peak_mib": 192.35009765625,
+      "fit_sha256": "81cc1bcc81a3f8bdf4a0279c685baafd1aa7eb7e15130e7f65e5ca8e3e38e0e8",
+      "base_parameters": {
+        "main": 2505094,
+        "s1": 1515909,
+        "s2": 1517211,
+        "s3": 1515393,
+        "s4": 1516683,
+        "s5": 1517346
+      },
+      "additional_parameters": {
+        "main_A": 18,
+        "s1_A": 18,
+        "main": 34,
+        "s2": 21,
+        "s5": 21,
+        "s4": 6
+      },
+      "train_A_rows": 841,
+      "train_B_rows": 147,
+      "train_A_people": 267,
+      "train_B_people": 102
+    },
+    {
+      "seed": 4921,
+      "seconds": 30.041973018087447,
+      "device": "NVIDIA L20",
+      "peak_mib": 192.35009765625,
+      "fit_sha256": "c256121777bc6091e8d49dff68b1d1a369a98946e12418cfcc2b02c3715dc95d",
+      "base_parameters": {
+        "main": 2505094,
+        "s1": 1515909,
+        "s2": 1517211,
+        "s3": 1515393,
+        "s4": 1516683,
+        "s5": 1517346
+      },
+      "additional_parameters": {
+        "main_A": 18,
+        "s1_A": 18,
+        "main": 34,
+        "s2": 21,
+        "s5": 21,
+        "s4": 6
+      },
+      "train_A_rows": 841,
+      "train_B_rows": 147,
+      "train_A_people": 267,
+      "train_B_people": 102
+    },
+    {
+      "seed": 7351,
+      "seconds": 29.716733105946332,
+      "device": "NVIDIA L20",
+      "peak_mib": 192.35009765625,
+      "fit_sha256": "f5dfa0e17dbcbf842dc16df8b8f9248911c6ba01b88208b7ab1fbb6c7bbb98ac",
+      "base_parameters": {
+        "main": 2505094,
+        "s1": 1515909,
+        "s2": 1517211,
+        "s3": 1515393,
+        "s4": 1516683,
+        "s5": 1517346
+      },
+      "additional_parameters": {
+        "main_A": 18,
+        "s1_A": 18,
+        "main": 34,
+        "s2": 21,
+        "s5": 21,
+        "s4": 6
+      },
+      "train_A_rows": 841,
+      "train_B_rows": 147,
+      "train_A_people": 267,
+      "train_B_people": 102
+    }
+  ]
+}

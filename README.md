@@ -84,3 +84,9 @@ CircuITS 预测电解质与未来血酮的联合分布，EDDI 在报告揭示前
 [实验报告](experiments/bhb_full_m1_m5_20261205/results/实验报告.md) · [五项评分和配对区间](experiments/bhb_full_m1_m5_20261205/results) · [模型代码与运行说明](experiments/bhb_full_m1_m5_20261205/code)
 
 [评测体系与七个基线的论文主指标](experiments/bhb_evaluation_endpoints_20261205/results/评测体系与基线主指标.md) · [同患者补评数据与固定预算曲线](experiments/bhb_evaluation_endpoints_20261205/results) · [冻结预测复评代码](experiments/bhb_evaluation_endpoints_20261205/code)
+
+## 主模型与五个专用模型全量复评 · 2026-12-05
+
+三种子在开发与已用外层患者上比较读后 CRPS、五个 bench、七种外部方法及固定读取预算。
+
+[实验报告](experiments/bhb_six_revision_20261205/results/实验报告.md) · [主模型与全部外部对照](experiments/bhb_six_revision_20261205/results/main_vs_baselines.csv) · [五个专用模型的前后比较](experiments/bhb_six_revision_20261205/results/specialists.csv) · [冻结协议与代码](experiments/bhb_six_revision_20261205/code)

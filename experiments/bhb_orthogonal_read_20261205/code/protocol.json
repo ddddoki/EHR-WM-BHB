@@ -1,0 +1,11 @@
+{
+  "run": "bhb_orthogonal_read_20261205",
+  "stage": "train_and_freeze_only",
+  "seeds": [1204, 4921, 7351],
+  "anchor": "bhb_full_m1_m5_20261205 / long, paired seed. Preserve M1, B blind marginal and long policy evaluated on its original blind features. Re-score all B3 selectors on the new posterior when evaluating.",
+  "change": "M2-M4 add a third whitened electrolyte loading orthogonal to the old Na-Cl and bicarbonate correction axes. Sign follows common Na+Cl. Its bounded coefficient uses intercept, exp(-sample-to-target gap/4h), and at most one blind historical draw. Weight and conditional uncertainty preserve each blind component BHB marginal exactly.",
+  "fit": "102 natural patients, 104 targets, 147 windows, archived patient-exclusive backbone predictions, frozen fitted long head, three additional parameters per seed, 180 Adam steps, lr 0.022. Original train loss: CRPS/3.104 + 0.45 Brier + 0.40 four-dimensional energy + 0.10 panel NLL + 0.04 squared added parameters. Four scrambled 4096-pair Sobol grids. Weight equally by patient, then endpoint, then window. No model selection.",
+  "inference": "Apply fitted long joint then OrthogonalReportHead then the archived arms routine at measured panel. Use its conditional for read CRPS and Brier and its joint for B5. Keep the original long-policy training median and run EDDI, MTGP and CircuITS policies on identical new outcomes and matched budgets.",
+  "independent_cohort": "Pending new eligible population with verified patient exclusion across previous fitting, pretraining, selection and evaluation. No development, quarantine or previously evaluated outer labels for this run.",
+  "endpoints": "Freeze prior blueprint. Natural 72h BHB absence, available independent electrolyte panel before future direct positive quantitative BHB sample within 12h. Patient-level paired CRPS: baseline minus candidate. Two external primary tests (NCDSSM-NL, MTGP), Holm for individual claims and positive evidence for both before simultaneous superiority. 4000 paired patient bootstrap draws, score per frozen seed then average. Secondary B1-B5 with matched information, eligibility and budgets, baseline-native supportive endpoints. Seven external methods, retained selective report model as internal reference. B3 policy-only methods require a shared read backend."
+}
