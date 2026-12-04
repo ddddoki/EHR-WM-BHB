@@ -1,0 +1,87 @@
+{
+  "reference_folds": [
+    {
+      "fold": 0,
+      "fit_patients": 82,
+      "held_patients": 42,
+      "train_views": 368,
+      "held_rows": 95,
+      "seconds": 650.3283567428589,
+      "frozen_runtime_archive_crps_abs_error": 1.5372131811908218e-07
+    },
+    {
+      "fold": 1,
+      "fit_patients": 83,
+      "held_patients": 41,
+      "train_views": 370,
+      "held_rows": 94,
+      "seconds": 605.8522143363953,
+      "frozen_runtime_archive_crps_abs_error": 1.5372131811908218e-07
+    },
+    {
+      "fold": 2,
+      "fit_patients": 83,
+      "held_patients": 41,
+      "train_views": 378,
+      "held_rows": 90,
+      "seconds": 716.6711325645447,
+      "frozen_runtime_archive_crps_abs_error": 1.5372131811908218e-07
+    }
+  ],
+  "readouts": [
+    {
+      "seed": 1204,
+      "trainable_parameters": 2,
+      "params": [
+        0.056612712419868344,
+        0.21118957261689875
+      ],
+      "loss": [
+        0.6446508943754706,
+        0.6307319070730631
+      ],
+      "seconds": 3.358055591583252,
+      "peak_mib": 24.76611328125,
+      "blind_error": 1.1102230246251565e-16,
+      "posterior_error": 0.0,
+      "panel_error": 0.0,
+      "sha256": "ffb4f8b4b998cd430af54a919955562e0e222ff9bf33ea2fb6bfa5177aae1b5a"
+    },
+    {
+      "seed": 4921,
+      "trainable_parameters": 2,
+      "params": [
+        0.1025886462460833,
+        0.23280061817648512
+      ],
+      "loss": [
+        0.6408883347559705,
+        0.6237105924123034
+      ],
+      "seconds": 3.3302524089813232,
+      "peak_mib": 24.76611328125,
+      "blind_error": 1.1102230246251565e-16,
+      "posterior_error": 0.0,
+      "panel_error": 0.0,
+      "sha256": "31d36b97918ebf3a0954a77869034662e19e093cee4274f1a849cf713c354434"
+    },
+    {
+      "seed": 7351,
+      "trainable_parameters": 2,
+      "params": [
+        0.11328730506863342,
+        0.17170366338379803
+      ],
+      "loss": [
+        0.6286723249876401,
+        0.6135353360623064
+      ],
+      "seconds": 3.454037666320801,
+      "peak_mib": 24.76611328125,
+      "blind_error": 1.1102230246251565e-16,
+      "posterior_error": 0.0,
+      "panel_error": 0.0,
+      "sha256": "717adea5e646ff51e39b0996a4e28403fea994d24e61867e015dbfb0884ab3d1"
+    }
+  ]
+}

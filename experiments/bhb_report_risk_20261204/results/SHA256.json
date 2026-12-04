@@ -1,0 +1,22 @@
+{
+  "五项评测.csv": "67c24ce86e54e27c31a49af192d992f886bcb2ed8223f46d075a79813bb864b2",
+  "保持读前分布的患者配对差.csv": "5fa58904dacd5a5fe7828e1248460bfec2461e7bbb8445c46aa904908b9fd9d4",
+  "保持读前分布的联合预测.csv": "d5aa637691ce11f387340cb8ae389e90b2235f3e7eb1bfac57192af23396b080",
+  "保持读前分布的训练折外诊断.csv": "de24ef0521601efd2660b7ce60bdd7eb48fdd9af47de83730b69601bebe7e021",
+  "保持读前分布的选报告收益.csv": "aa1b0a82784fe0db7fe9be63b29fdb9d65455f3ce068f091483c8adcdd5ebd3c",
+  "固定选报告规则.csv": "bbfabdd9a5dd2a32f642aedb77af1dbf7638b5afffbbc2e6e5d1194daf41aa33",
+  "实测高低值分层.csv": "d9a5bab4a12b4dfda2cbdef9322f5cce5642d9ca07890d97ca564f050ac9ec7f",
+  "患者敏感性.csv": "cd36107f068b4b61ee191d2ce3b8022955942c002c107fdeaa898d127809bd3a",
+  "患者配对差.csv": "f98673e8eaeb571e3d9f04952571582f4c9b8f849e8c00324a908d27ff95c9a9",
+  "新模块训练折外评估.csv": "6065904ae8f96cb7f03b15cd1b50f809598e102fe98e1924998a6836a44998e1",
+  "联合分数积分验收.csv": "70db34d056951405c9c181dedaeb3d74b33fc706321f45ae25c79c9bad9383d5",
+  "联合预测.csv": "3e0eec1a4e796f5715c16c11456e9a24a79dbf020320bebc3dc790f79a040b31",
+  "血酮预测与基线.csv": "56102778850f1595d147ce03f0a03cae5acf61adc1b438c8bea59d9c7b22bcf9",
+  "训练种子评分.csv": "9032b9e7207a6adc97f972bb9dde3c98da84b85f40ebba095a25dd648d2eb038",
+  "实验报告.md": "f52a4d9f36c0d0308590f9cd88ee5e13e4ca1afe281b85d240d62286766e66e7",
+  "实验配置.md": "3e40dbfb8759f7f255f8d7acd2d36530d60aa5eeb9c069d5960edc5a8038d657",
+  "读后误差对照.png": "eb40467b8572a7fd8b44902bd89cec50e79414f39623d8331b00a2a8bc209b03",
+  "训练与检查点.json": "d5b009d87ee5471261168907dea1f1a373ea1eda247ed907a888a8f10c3a4abb",
+  "保持读前分布的训练验收.json": "98f9e6c878f87aebc32b5105daa982213547060d899e4cea211fe552b70a7263",
+  "端到端推理验收.json": "3caf8c77de1de306ebea6975ac7e292bb2a2e8ce6785a676264454bf64db75bb"
+}

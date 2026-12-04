@@ -1,0 +1,7 @@
+﻿reference,metric,patients,improved,tied,min_leave_one_out_gain,max_leave_one_out_gain
+selective,crps,25,14,0,-0.0183945584142776,-0.005199519778505452
+selective,brier,25,16,0,-0.001341157252070147,0.0015962825182023205
+selective,both,25,12,,,
+NCDSSM-NL,crps,25,12,0,-0.024224820756892373,0.012413147517168854
+NCDSSM-NL,brier,25,13,0,-0.011068847564191327,0.003262093975821688
+NCDSSM-NL,both,25,9,,,

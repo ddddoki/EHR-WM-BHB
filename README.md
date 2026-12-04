@@ -51,3 +51,5 @@
 [实验报告](experiments/bhb_sparse_readout_20261204/results/实验报告.md) · [患者等权聚合评分](experiments/bhb_sparse_readout_20261204/results/血酮读出改进数据.zip) · [模型与推理代码](experiments/bhb_sparse_readout_20261204/code)
 
 [稀疏血酮模型三卡复跑记录](experiments/bhb_sparse_readout_rerun_20261204/results/实验报告.md)
+
+[稀疏血酮读报告修正的两项患者等权实验](experiments/bhb_report_risk_20261204/results/实验报告.md) · [配对评分与数据包](experiments/bhb_report_risk_20261204/results/报告读出实验聚合数据.zip)
