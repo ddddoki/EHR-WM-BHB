@@ -1,0 +1,168 @@
+{
+  "seeds": [
+    {
+      "seed": 1204,
+      "start_unix": 1796380063.0333126,
+      "end_unix": 1796380068.783766,
+      "gpu_name": "NVIDIA L20",
+      "gpu_index": 1,
+      "total_mib": 48511.1875,
+      "peak_active_mib": 67.0537109375,
+      "peak_reserved_mib": 82.0,
+      "oof_B_max_error": 0.0,
+      "readout": {
+        "seed": 1204,
+        "original_loss": 0.5011036310187655,
+        "final_loss": 0.4383947544381528,
+        "seconds": 1.645056154113263,
+        "active_MiB": 24.34130859375,
+        "trainable_parameters": 30,
+        "fit_hash": "d3b02671ae8e320c69beaa9cb2de9325cac6c3e7ca73fac78b04181c9f9316c5",
+        "folds": 3,
+        "training_A_rows": 1096,
+        "training_B_rows": 279,
+        "backbone_sha256": "74bd883ec5374a00a0c7b3affa9f633b65c16be6d4c3415459c9259c55db8800",
+        "checks": {
+          "original_replay_error": 3.638275484774134e-07,
+          "prior_weight_error": 5.551115123125783e-17,
+          "posterior_weight_error": 4.696243394164412e-14,
+          "fixed_panel_error": 0.0,
+          "paired_log_update_error": 2.220446049250313e-16,
+          "coherence_error": 4.18554080283684e-14
+        }
+      },
+      "reference": {
+        "log_moment_max_error": 3.3306690738754696e-16,
+        "panel_parameter_error": 0.0,
+        "route_weight_error": 0.0
+      },
+      "interface": {
+        "seed": 1204,
+        "all_rows_original_batch_max_error": {
+          "A": 0.0,
+          "B": 4.440892098500626e-16
+        },
+        "eight_rows_rebatched_bfloat16_max_error": {
+          "A": 0.00044200682191419816,
+          "B": 0.0007548655102083135
+        }
+      }
+    },
+    {
+      "seed": 4921,
+      "start_unix": 1796380063.033592,
+      "end_unix": 1796380068.0559936,
+      "gpu_name": "NVIDIA L20",
+      "gpu_index": 5,
+      "total_mib": 48511.1875,
+      "peak_active_mib": 67.0537109375,
+      "peak_reserved_mib": 82.0,
+      "oof_B_max_error": 0.0,
+      "readout": {
+        "seed": 4921,
+        "original_loss": 0.49821819937754896,
+        "final_loss": 0.4393725334950937,
+        "seconds": 1.7031942172907293,
+        "active_MiB": 24.34326171875,
+        "trainable_parameters": 30,
+        "fit_hash": "1e1c54c8236b80408870ffdcba9a88dea8c345d8f841eabcd6bd653b9e349338",
+        "folds": 3,
+        "training_A_rows": 1096,
+        "training_B_rows": 279,
+        "backbone_sha256": "26297e76885e935d062f0e67a88fbe708c557814b356a245d17472a1d15ec389",
+        "checks": {
+          "original_replay_error": 5.307791665076778e-07,
+          "prior_weight_error": 5.551115123125783e-17,
+          "posterior_weight_error": 4.835021272242557e-14,
+          "fixed_panel_error": 0.0,
+          "paired_log_update_error": 2.220446049250313e-16,
+          "coherence_error": 5.340172748447003e-14
+        }
+      },
+      "reference": {
+        "log_moment_max_error": 3.3306690738754696e-16,
+        "panel_parameter_error": 0.0,
+        "route_weight_error": 0.0
+      },
+      "interface": {
+        "seed": 4921,
+        "all_rows_original_batch_max_error": {
+          "A": 0.0,
+          "B": 6.661338147750939e-16
+        },
+        "eight_rows_rebatched_bfloat16_max_error": {
+          "A": 8.776431066825907e-05,
+          "B": 0.0002167017918379699
+        }
+      }
+    },
+    {
+      "seed": 7351,
+      "start_unix": 1796380063.0334194,
+      "end_unix": 1796380068.0035834,
+      "gpu_name": "NVIDIA L20",
+      "gpu_index": 6,
+      "total_mib": 48511.1875,
+      "peak_active_mib": 67.0537109375,
+      "peak_reserved_mib": 82.0,
+      "oof_B_max_error": 0.0,
+      "readout": {
+        "seed": 7351,
+        "original_loss": 0.4985150191075973,
+        "final_loss": 0.43694477535882653,
+        "seconds": 1.5484758280217648,
+        "active_MiB": 24.33544921875,
+        "trainable_parameters": 30,
+        "fit_hash": "950c4767226837130909c7bac915bd5546ffc6d385081c92d9b7ecd8565b7dd1",
+        "folds": 3,
+        "training_A_rows": 1096,
+        "training_B_rows": 279,
+        "backbone_sha256": "e7190086c6ffcb8fcb41d3f220a1cb85805081f65afb9668cd13377c6ecb6d5a",
+        "checks": {
+          "original_replay_error": 2.033279591362458e-07,
+          "prior_weight_error": 5.551115123125783e-17,
+          "posterior_weight_error": 6.761258219967203e-14,
+          "fixed_panel_error": 0.0,
+          "paired_log_update_error": 2.220446049250313e-16,
+          "coherence_error": 7.87148124459236e-14
+        }
+      },
+      "reference": {
+        "log_moment_max_error": 3.3306690738754696e-16,
+        "panel_parameter_error": 0.0,
+        "route_weight_error": 0.0
+      },
+      "interface": {
+        "seed": 7351,
+        "all_rows_original_batch_max_error": {
+          "A": 0.0,
+          "B": 4.440892098500626e-16
+        },
+        "eight_rows_rebatched_bfloat16_max_error": {
+          "A": 0.0007054663761465463,
+          "B": 0.0006159198425477186
+        }
+      }
+    }
+  ],
+  "blind_reference": {
+    "rows": 70,
+    "checkpoint_sha256": "20d722709ab7172c5b8317dc81116cedecd5b562f22fa23894615eb49f72b76e",
+    "input_sha256": "10d883315afa0850e465a9071d1f4431c22be2dbdc0ad9ed48914c45333ddb0b",
+    "blind_reference_crps_max_abs_error": 2.763471194100475e-07
+  },
+  "pinned": {
+    "backbone": {
+      "1204": "74bd883ec5374a00a0c7b3affa9f633b65c16be6d4c3415459c9259c55db8800",
+      "7351": "e7190086c6ffcb8fcb41d3f220a1cb85805081f65afb9668cd13377c6ecb6d5a",
+      "4921": "26297e76885e935d062f0e67a88fbe708c557814b356a245d17472a1d15ec389"
+    },
+    "source": {
+      "selective.py": "7cdb299f90acafb11a168f12e3d1ef4742c53d619b0a902be83525a984d43302",
+      "fit_readout.py": "937da3c0e04e2a9934168fc650d712c81f01a6d1db3935af26999ff6e6f455fc",
+      "export_oof.py": "12358e19da1914096e11772dd1c3c016c4014cddfc14dc15559cc3ed90480da6",
+      "verify_interface.py": "c0042cd4764aa17fd3e0730cbbba36a89b5bd62bb071ca6c95698d701cf6b4ab",
+      "readout.py": "6d80cbc7c2846f83d478611374caa98f21ded715be5e4f8bfbd083b9754eb190"
+    }
+  }
+}

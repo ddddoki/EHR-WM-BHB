@@ -49,3 +49,5 @@
 ## 稀疏血酮预测的读出层修订 · 2026-12-04
 
 [实验报告](experiments/bhb_sparse_readout_20261204/results/实验报告.md) · [患者等权聚合评分](experiments/bhb_sparse_readout_20261204/results/血酮读出改进数据.zip) · [模型与推理代码](experiments/bhb_sparse_readout_20261204/code)
+
+[稀疏血酮模型三卡复跑记录](experiments/bhb_sparse_readout_rerun_20261204/results/实验报告.md)
