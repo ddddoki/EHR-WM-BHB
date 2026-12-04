@@ -19,6 +19,20 @@ def f(x):return format(float(x),'.3f')
 def pct(x):return format(float(x),'.1%')
 def interval(r,k):return f"{float(r[k]):+.3f} [{float(r[k+'_lo']):+.3f}, {float(r[k+'_hi']):+.3f}]"
 def modelrow(m,t):return find('新旧模型主表',model=m,task=t)
+def supplement_baselines():
+    folder=OUT.parent/'bhb_five_supp_20261204'
+    board=read('新旧模型主表')
+    for metric,table in [('wis','区间与点预测'),('brier','高血酮事件')]:
+        with (folder/(table+'.csv')).open(encoding='utf-8-sig') as file:
+            sources={(r['model'],r['task'],r['arm'],r['history']):r for r in csv.DictReader(file)}
+        for row in board:
+            if row['model'] not in ('HealthArc','GraFITi'):continue
+            original=sources[tuple(row[k] for k in ('model','task','arm','history'))]
+            assert all(row[k]==original[k] for k in ('patients','distinct_targets','paired_windows_targets'))
+            for suffix in ('','_lo','_hi'):
+                key=metric+suffix
+                row[key]=original[key]
+    write('新旧模型主表',board)
 def contrast(m,ref,t,metric):
     r=find('配对模型差',model=m,reference=ref,task=t,arm='read' if t=='B' else 'blind',history='natural' if t=='B' else 'all_mask')
     return interval(r,metric+'_gain')
@@ -64,6 +78,7 @@ def figure():
         if k=='coverage90':ax.axvline(90,linestyle='--',color='#9b642f');ax.set_xlim(0,102)
     fig.savefig(OUT/'模型容量与预训练剂量.png',dpi=175,bbox_inches='tight');plt.close(fig)
 def main():
+    supplement_baselines()
     meta=gpu();figure();primary='large-D4-pre';extended='large-D4-pre20'
     title={'previous-D4':'上一轮 D4','compact-D4-scratch':'紧凑 D4 · 0 轮','compact-D4-pre':'紧凑 D4 · 10 轮','large-D4-scratch':'大 D4 · 0 轮','large-D4-pre':'大 D4 · 10 轮','large-D4-pre20':'大 D4 · 20 轮','NCDSSM-NL':'NCDSSM-NL','HealthArc':'HealthArc','GraFITi':'GraFITi'}
     lines=['# 扩大神经网络和化验预训练后的血酮预测实验','',
@@ -80,7 +95,7 @@ def main():
             '| 实验组与参照 | A MAE 改善 [95% 区间] | B 读后 MAE 改善 [95% 区间] | B 读后 CRPS 改善 [95% 区间] |','|---|---:|---:|---:|']
     for m,ref,n in [(primary,'previous-D4','大 D4 10 轮相对上一轮 D4'),(primary,'matched compact','同为 10 轮，大模型相对紧凑模型'),(primary,'no pretraining','大 D4 的 10 轮相对 0 轮'),(extended,'10 epochs pretraining','大 D4 的 20 轮相对 10 轮'),(primary,'same-budget G4','相同大模型上，固定 D4 相对 G4'),('compact-D4-pre','NCDSSM-NL','紧凑 D4 10 轮相对 NCDSSM-NL')]:
         lines.append(f"| {n} | {contrast(m,ref,'A','mae')} | {contrast(m,ref,'B','mae')} | {contrast(m,ref,'B','crps')} |")
-    lines+=['','扩大容量和延长预训练应依据同结构、同数据的配对行解释。与上一轮 D4 的差异还包含历史编码、报告读出和条件化方法的变化。所用 NCDSSM-NL 等五个外部模型沿用此前同分折的预测结果，三种有完整分布的基线另复核存档权重。GraFITi 和 HealthArc 的原概率校准器仍需恢复，既有 MAE、CRPS、覆盖率与宽度照常列出。','',
+    lines+=['','扩大容量和延长预训练应依据同结构、同数据的配对行解释。与上一轮 D4 的差异还包含历史编码、报告读出和条件化方法的变化。五个外部模型沿用此前同分折的预测。GraFITi 和 HealthArc 的 Brier、WIS 取自同患者、同终点的训练折三折校准补评，其余主表指标沿用原始归档。GraFITi 的 A 任务重新校准后有小幅逐例复现偏差，详见[五基线补评与校验](https://github.com/ddddoki/EHR-WM-BHB/tree/b6240450b371ebf4fd328e2a4e4917f49203e741/experiments/bhb_five_supp_20261204/results)。','',
             '## 九项 Bench','',
             '| Bench | 大 D4、预训练 10 轮的读数 |','|---|---|']
     a,b=modelrow(primary,'A'),modelrow(primary,'B');gain=find('B_读报告收益',model=primary,history='natural');c=find('C_事前报告价值',model=primary,history='natural',rule='V')
