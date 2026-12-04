@@ -1,0 +1,14 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "coefficients": [
+    0.2206013934965214,
+    0.5520850258898271
+  ],
+  "control_rows_replayed": 94,
+  "max_control_score_error": 0.0,
+  "max_previous_new_score_error": 4.509054601919971e-09,
+  "fit_sha256": "3c7a6be59ce930cd510c798c9ab200c333df3e0b69d78c79f861a70bfe23dde4",
+  "frozen_branch_sha256": "5b79693287adc20bd207fde296fb824d16d94abfe9f04e8dad861bc4b9a251dd",
+  "protocol_sha256": "9bff1f4a3a9338356a5b2e4ec12043fcd22807396ac697febf5af12d2925dfbe",
+  "bootstrap_replicates": 4000
+}

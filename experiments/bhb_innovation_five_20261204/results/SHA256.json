@@ -1,0 +1,14 @@
+{
+  "code/score.py": "7f9b74d343d99f1f2cb5c33716804334b25e074a7de558c24452097d0732342a",
+  "code/report.py": "1f9575ffd5c845de199b083b7065900a662081f187fd8626e2fd722da99658e0",
+  "code/protocol.json": "9bff1f4a3a9338356a5b2e4ec12043fcd22807396ac697febf5af12d2925dfbe",
+  "results/scores.csv": "02ffd0b08cb1015ed782e0afd338b37ab2bdb22b8dc4cf4d019016151ed6cce8",
+  "results/paired.csv": "3cde4ed3fba3c94446b37dfd93a439be7f7d6ec2f31521d425ed5de2e4d8d152",
+  "results/comparisons.csv": "b7989feffa189f395f5e8224a113fd4f6ac920dfde244fb6b6d7cc3bdb51a978",
+  "results/seed_scores.csv": "7fc5e55599c2ecaf63cfae94e3dee9cdc1f41ada9e4026f8abc20b8d63f2bbae",
+  "results/cohorts.csv": "b46a92edaa1cf0768683b02137a717259735b3b08a085b4c9fecc8ddf2dd8852",
+  "results/read_rates.csv": "43d552704066e2d65419befc595fbe4a6b4e2b2c2fdcd245a6de49aa305a899c",
+  "results/replay.json": "01bce84271aa6852bdc09d925abc56270bb97e12edfaee9a91ca8128ffe7a203",
+  "results/five.png": "2a6f3779bce7594dcb55c1b340c7835f55b3400c18eeb26ec241c6342c476d05",
+  "results/实验报告.md": "ded94210706a27bd40c2c5a3bdc7967e45373e37a90ff808f8b5639b3219bae6"
+}

@@ -1,0 +1,5 @@
+﻿split,task,patients,targets,windows,window_targets,high_targets
+dev,A,69,105,224,242,19
+dev,B,25,28,38,38,5
+outer,A,84,111,237,260,30
+outer,B,30,31,47,47,7

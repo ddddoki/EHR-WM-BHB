@@ -1,0 +1,15 @@
+{
+  "experiment": "bhb_innovation_five_20261204",
+  "frozen_report_model": "bhb_report_innovation_20261204",
+  "frozen_revision": "f2f3480344bce3a6faf3886023a471e138f7f447",
+  "source_sha256": "5b79693287adc20bd207fde296fb824d16d94abfe9f04e8dad861bc4b9a251dd",
+  "fit_sha256": "3c7a6be59ce930cd510c798c9ab200c333df3e0b69d78c79f861a70bfe23dde4",
+  "seeds": [1204,4921,7351],
+  "B1": "Original selective A blind CRPS in all naturally missing and artificially masked views, excluding unmasked keep views.",
+  "B2": "Selective calibrated blind CRPS minus the retained branch's read CRPS on natural-gap B cases.",
+  "B3": "Frozen prospective rule, training-median threshold. Recompute gains and matched-reading-rate random reference with the new posterior, for every selector on the same backend. Also compare selective's original policy-backend pair.",
+  "B4": "Primary: probability of BHB >= 3 mmol/L from the retained branch's read mixture. Also list the old frozen standalone risk head as a separate comparator.",
+  "B5": "Score the inherited selective pre-report four-dimensional joint output. The new report head specifies only a post-report BHB distribution.",
+  "cohorts": ["development", "previously evaluated same-center outer patients"],
+  "scoring": "Original-scale GPU readout, original seedwise scoring then averaging, equal patients, equal targets within patient, equal repeated windows within target. Paired patient bootstrap (4000 draws, RNG seed 20261204). No refit."
+}
