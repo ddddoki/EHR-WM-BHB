@@ -1,0 +1,10 @@
+{
+  "original_blind_crps": 1.1119346729228354,
+  "original_read_crps": 1.0681137617014032,
+  "original_abs_log_mean_update": 0.17215855410329875,
+  "selective_abs_log_mean_update": 0.22374091649581435,
+  "original_absolute_standardized_update": 0.2193711035848795,
+  "selective_absolute_standardized_update": 0.21937111948478552,
+  "max_standardized_shift_difference": 8.66215770001233e-07,
+  "max_posterior_weight_difference": 5.307791665076778e-07
+}

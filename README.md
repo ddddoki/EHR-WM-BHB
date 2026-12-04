@@ -70,3 +70,5 @@ CircuITS 预测电解质与未来血酮的联合分布，EDDI 在报告揭示前
 [固定风险读出模块在五项评测中的同人对照](experiments/bhb_fixed_risk_five_20261204/results/实验报告.md) · [配对评分与数据包](experiments/bhb_fixed_risk_five_20261204/results/五项复评汇总数据.zip)
 
 [开发组五项基线对比柱状图](experiments/bhb_fixed_risk_five_20261204/results/figures/开发组五项基线对比.png)
+
+[固定读前校准的电解质报告更新分支：B2 与读后 CRPS](experiments/bhb_report_innovation_20261204/results/实验报告.md) · [配对结果](experiments/bhb_report_innovation_20261204/results/paired.csv)

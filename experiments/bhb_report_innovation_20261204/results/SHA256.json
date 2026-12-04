@@ -1,0 +1,17 @@
+{
+  "results/实验报告.md": "86903b0083ad414f89543ef18bd7dfd34a9326c2f158a011a47cf601e06da107",
+  "results/cohorts.csv": "c9b7103a139328a0e0f1f69394c7ca4810a9a8f0c30a3efb5e2140c9e016132e",
+  "results/diagnosis.json": "53c1d57e13a5eba8e03a5bea7fc44f3492d5577be76891f70c9632fe7b1dbb11",
+  "results/fit.json": "3c7a6be59ce930cd510c798c9ab200c333df3e0b69d78c79f861a70bfe23dde4",
+  "results/paired.csv": "a4db00c7fc43a18812b756e06530fe905961e376d694d1f4871986393eda3a07",
+  "results/scores.csv": "cab45115b3bc96654292e935a1c0cb531717d55898039336a20448a7fdab14e5",
+  "results/seeds.csv": "3d4eb2b1d8df24a3bfffd6b4b9d00469bb7934aea669cb8de86e418fbfcbeb89",
+  "results/paired.png": "f5df54d0d615898df8e6736babfd4252a489e23f90c61978a6f630efcb22e27b",
+  "code/branch.py": "5b79693287adc20bd207fde296fb824d16d94abfe9f04e8dad861bc4b9a251dd",
+  "code/data.py": "a8314e1279ccb3ecff95dbe6a9010ec404c2be5f08d58fbb7d42542be8ff55a4",
+  "code/evaluate.py": "4eb9683db8d018b6fc779e2cac38a394555b2fe1146505a08b14fa48ebfc173f",
+  "code/fit.py": "6c95cd008629be82f79403b4b65c0dcc7bf9b063f7daa174d699bd96e6c7684f",
+  "code/plot.py": "712a811c08f2833734ea21559849684cdbe2e54b36a74b0914436080b0e37b84",
+  "code/protocol.json": "a9ef04b29f0bc6a8cd7e0a5c5293d969b68416496e0abb4004c5f6cc39271ec2",
+  "code/stage_training.py": "f378e314c39cebba4194c79247ea8e6786129af6ebe5b366a9d2b7fd33a4d6c8"
+}

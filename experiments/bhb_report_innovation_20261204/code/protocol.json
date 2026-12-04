@@ -1,0 +1,13 @@
+{
+  "candidate": "selective with a second report update",
+  "task": "B, naturally missing BHB in the preceding 72 hours and a returned electrolyte panel",
+  "blind": "Return the frozen selective mixture exactly. No fitting or recalibration.",
+  "read": "Mix the selective posterior with an affine transport of its blind mixture by the NCDSSM-NL read-versus-blind change in log-BHB mean and standard deviation.",
+  "gate": "d = abs(mu_read - mu_blind)/sd_blind; g=d/(1+d); alpha=(1-g)*a0+g*a1. Both coefficients lie in [0,1].",
+  "fit": "One pair of coefficients shared by the three seeds. Minimize seed-averaged original-scale read CRPS on natural training patients' OOF base predictions, with equal weight per patient, then target, then window. Quadratic shrinkage towards 0.5 with strength (8/n_patients) times mean CRPS curvature per coefficient.",
+  "seeds": [1204,4921,7351],
+  "comparators": ["selective","NCDSSM-NL"],
+  "primary": ["B2 = blind CRPS - read CRPS","read CRPS"],
+  "evaluation": "Same development patients and previously evaluated outer patients, no tuning on either during this run. Paired patient bootstrap, 4000 draws, seed 20261204, separate marginal 95% intervals. Inference per seed followed by score averaging.",
+  "diagnosis": "Development natural group: compare the original and calibrated D4 blind scores, posteriors, update in log mean, and CRPS change. Compare conditional weights and standardized updates. Original D4 is a diagnostic reference."
+}
