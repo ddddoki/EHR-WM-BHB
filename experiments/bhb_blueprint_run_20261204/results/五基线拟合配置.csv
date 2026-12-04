@@ -1,0 +1,6 @@
+﻿model,trainable_parameters,epochs,seed,candidates_in_inner_validation,train_patients_A,train_patients_B
+GRU-D,6479,8,1204,0,267,124
+NCDSSM-NL,299,8,1204,0,267,124
+GraFITi,31745,8,1204,0,267,124
+MTGP,36,8,1204,0,267,124
+HealthArc,8293186,1,1204,0,267,124

@@ -1,0 +1,10 @@
+﻿task,loss_eligibility,patients,windows,target_keys,visibility_rows
+A,core,267,749,359,1096
+A,hist,267,749,359,1095
+A,glu,255,716,346,1059
+B,core,124,213,138,279
+B,hist,124,213,138,279
+B,glu,124,213,138,279
+P,core,580,4893,4893,8521
+P,hist,580,4893,4893,8509
+P,glu,0,0,0,0

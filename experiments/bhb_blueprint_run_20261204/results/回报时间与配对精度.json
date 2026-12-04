@@ -1,0 +1,164 @@
+{
+  "train": {
+    "cohort": {
+      "paired": {
+        "patients": 36,
+        "windows": 66,
+        "targets": 42,
+        "panels": 54,
+        "median_report_to_target_hours": 3.6083333333333334
+      },
+      "natural": {
+        "patients": 102,
+        "windows": 147,
+        "targets": 104,
+        "panels": 114,
+        "median_report_to_target_hours": 2.6333333333333333
+      },
+      "all": {
+        "patients": 124,
+        "windows": 213,
+        "targets": 138,
+        "panels": 162,
+        "median_report_to_target_hours": 2.9
+      }
+    },
+    "flow": {
+      "future_bhb": {
+        "windows": 749,
+        "patients": 267
+      },
+      "complete_panel": {
+        "windows": 434,
+        "patients": 202
+      },
+      "later_distinct_bhb": {
+        "windows": 213,
+        "patients": 124
+      }
+    },
+    "all": {
+      "sample_to_complete_report_hours": {
+        "q25": 1.0,
+        "median": 1.25,
+        "q75": 1.5833333333333333
+      },
+      "complete_report_to_BHB_sample_hours": {
+        "q25": 1.5166666666666666,
+        "median": 2.9000000000000004,
+        "q75": 5.133333333333334
+      }
+    },
+    "natural": {
+      "sample_to_complete_report_hours": {
+        "q25": 1.0333333333333332,
+        "median": 1.2833333333333332,
+        "q75": 1.6166666666666667
+      },
+      "complete_report_to_BHB_sample_hours": {
+        "q25": 1.4749999999999999,
+        "median": 2.633333333333333,
+        "q75": 4.716666666666667
+      }
+    },
+    "artificial": {
+      "sample_to_complete_report_hours": {
+        "q25": 0.9375000000000001,
+        "median": 1.2083333333333335,
+        "q75": 1.5499999999999998
+      },
+      "complete_report_to_BHB_sample_hours": {
+        "q25": 1.5583333333333333,
+        "median": 3.6083333333333334,
+        "q75": 5.6875
+      }
+    },
+    "positive_target_window_pairs": 841,
+    "paired_eligible_fraction_of_BHB_windows": 0.28437917222963954
+  },
+  "inner_validation": {
+    "cohort": {
+      "paired": {
+        "patients": 6,
+        "windows": 16,
+        "targets": 13,
+        "panels": 14,
+        "median_report_to_target_hours": 4.875
+      },
+      "natural": {
+        "patients": 25,
+        "windows": 38,
+        "targets": 28,
+        "panels": 30,
+        "median_report_to_target_hours": 3.05
+      },
+      "all": {
+        "patients": 28,
+        "windows": 54,
+        "targets": 38,
+        "panels": 41,
+        "median_report_to_target_hours": 3.6916666666666664
+      }
+    },
+    "flow": {
+      "future_bhb": {
+        "windows": 224,
+        "patients": 69
+      },
+      "complete_panel": {
+        "windows": 106,
+        "patients": 47
+      },
+      "later_distinct_bhb": {
+        "windows": 54,
+        "patients": 28
+      }
+    },
+    "all": {
+      "sample_to_complete_report_hours": {
+        "q25": 1.0541666666666667,
+        "median": 1.2833333333333332,
+        "q75": 1.7250000000000003
+      },
+      "complete_report_to_BHB_sample_hours": {
+        "q25": 1.5875,
+        "median": 3.6916666666666664,
+        "q75": 5.249999999999999
+      }
+    },
+    "natural": {
+      "sample_to_complete_report_hours": {
+        "q25": 1.1833333333333331,
+        "median": 1.3333333333333333,
+        "q75": 1.8000000000000005
+      },
+      "complete_report_to_BHB_sample_hours": {
+        "q25": 1.225,
+        "median": 3.05,
+        "q75": 4.870833333333334
+      }
+    },
+    "artificial": {
+      "sample_to_complete_report_hours": {
+        "q25": 0.9249999999999998,
+        "median": 1.0999999999999999,
+        "q75": 1.4833333333333334
+      },
+      "complete_report_to_BHB_sample_hours": {
+        "q25": 2.4125,
+        "median": 4.875,
+        "q75": 6.0
+      }
+    },
+    "positive_target_window_pairs": 242,
+    "paired_eligible_fraction_of_BHB_windows": 0.24107142857142858
+  },
+  "training_based_precision": {
+    "frozen_S1_training_patient_SD": 0.8133249773237432,
+    "normal_approx_95_halfwidth_n25": 0.31882339111090735,
+    "assumptions": "Training fitted predictions; descriptive precision planning only. No signed clinical effect threshold on record."
+  },
+  "normalization": "All new geometries use the archived training-fold norm, including the random-weight matched arm.",
+  "shared_checkpoint_sha256": "b17c3fdc568d6188d46131550b66499ae3a4ff536bb946435304e3d8bf4ef652",
+  "split_digest": "68025a9507a144928592a7198be10584bdf3b309cd1a18a915724cb0a133a575"
+}

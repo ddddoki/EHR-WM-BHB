@@ -1,0 +1,11 @@
+﻿role,stage,windows,patients
+train,future_bhb,749,267
+train,complete_panel,434,202
+train,later_distinct_bhb,213,124
+train,no_complete_panel,315,65
+train,no_later_distinct_BHB,221,78
+inner_validation,future_bhb,224,69
+inner_validation,complete_panel,106,47
+inner_validation,later_distinct_bhb,54,28
+inner_validation,no_complete_panel,118,22
+inner_validation,no_later_distinct_BHB,52,19

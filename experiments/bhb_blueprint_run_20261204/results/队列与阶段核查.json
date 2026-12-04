@@ -1,0 +1,114 @@
+{
+  "train": {
+    "patients_windows_targets": {
+      "future_BHB": [
+        267,
+        749,
+        359
+      ],
+      "complete_then_independent_BHB_candidates": [
+        124,
+        213,
+        143
+      ],
+      "direct_BHB_then_later_BHB_candidates": [
+        20,
+        45,
+        41
+      ]
+    },
+    "official_flow": {
+      "future_bhb": {
+        "windows": 749,
+        "patients": 267
+      },
+      "complete_panel": {
+        "windows": 434,
+        "patients": 202
+      },
+      "later_distinct_bhb": {
+        "windows": 213,
+        "patients": 124
+      }
+    }
+  },
+  "inner_validation": {
+    "patients_windows_targets": {
+      "future_BHB": [
+        69,
+        224,
+        105
+      ],
+      "complete_then_independent_BHB_candidates": [
+        28,
+        54,
+        40
+      ],
+      "direct_BHB_then_later_BHB_candidates": [
+        7,
+        14,
+        12
+      ],
+      "partial_then_independent_BHB_candidates": [
+        1,
+        2,
+        1
+      ]
+    },
+    "official_flow": {
+      "future_bhb": {
+        "windows": 224,
+        "patients": 69
+      },
+      "complete_panel": {
+        "windows": 106,
+        "patients": 47
+      },
+      "later_distinct_bhb": {
+        "windows": 54,
+        "patients": 28
+      }
+    }
+  },
+  "direct_reference": {
+    "direct": {
+      "n": 25,
+      "mean": 0.9327194851352282,
+      "ci95": [
+        0.5766680636504345,
+        1.3564713949370795
+      ]
+    },
+    "read": {
+      "n": 25,
+      "mean": 0.9699697408761427,
+      "ci95": [
+        0.6059446045364736,
+        1.3969526981827338
+      ]
+    },
+    "blind": {
+      "n": 25,
+      "mean": 0.9499461993310923,
+      "ci95": [
+        0.5950255934481149,
+        1.3727947854798968
+      ]
+    },
+    "delta": {
+      "n": 25,
+      "mean": -0.020023541545050635,
+      "ci95": [
+        -0.15717561516693843,
+        0.08622430292418076
+      ]
+    }
+  },
+  "independent_stage": {
+    "status": "not eligible",
+    "candidate_patients": 190,
+    "exposure_ledger_records": 341,
+    "historical_runs_with_unresolved_patient_linkage": 141,
+    "source": "DKA_BHB目标导向自适应条件多分支_模型与实验方案_2026-11-27.md, line 702; 研究目标与论文对照方案_20261129.txt, line 193"
+  }
+}
