@@ -98,3 +98,7 @@ CircuITS 预测电解质与未来血酮的联合分布，EDDI 在报告揭示前
 ## 分阶段共享主模型 · 2026-12-05
 
 [五阶段模型与基线对照](experiments/bhb_shared_stages_20261205/results/实验报告.md) · [患者配对增益](experiments/bhb_shared_stages_20261205/results/paired.csv)
+
+## 稀疏血酮预测的报告分支修订 · 2026-12-05
+
+[模型、五项评测与外部对照](experiments/bhb_robust_panel_20261205/results/实验报告.md) · [患者配对结果](experiments/bhb_robust_panel_20261205/results/paired.csv) · [预设训练协议](experiments/bhb_robust_panel_20261205/code/protocol.json)

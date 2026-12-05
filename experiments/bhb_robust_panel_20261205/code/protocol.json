@@ -1,0 +1,13 @@
+{
+  "run": "bhb_robust_panel_20261205",
+  "parent": "bhb_six_revision_20261205/main@f00ed7114dddfcec39aa8f3a1c571d24d5fd5c14",
+  "previous": "bhb_shared_stages_20261205/stage5@1d7e19ec64448819996546eec192e8950c76c05f",
+  "cohorts": "Original fold 0. A copied unchanged on all masked/natural windows. B uses all 147 training windows from 102 patients, patient/endpoint/window equalization. Evaluate separately on the reused 25/30 natural-report patients. No new independent cohort.",
+  "M1": "Retain the frozen parent distribution for task A and the complete B blind marginal. Reproduce the parent's scores.",
+  "M2": "Two regimes share all four blind BHB components. The informative regime starts at the parent. A wider electrolyte regime makes the panel conditionally independent of BHB; posterior odds are updated using the three observed panel values.",
+  "M4": "Parametrize X conditional on log BHB. Adjust the informative report's cross-covariance and the contrast between branch centers with baseline tail risk, lead time and recent bicarbonate. Preserve BHB marginal analytically; score the >=3 tail of the same posterior.",
+  "M5": "Adapt the electrolyte conditional noise scales and mean reversion to each patient's fresh previous electrolytes. Fit M2, M4, M5 together; evaluate cumulative contributions by masking fitted modules in the listed order (no causal attribution).",
+  "M3": "Fit a pre-report policy to patient-held-out signed CRPS gains. Optimize a differentiable weighted selection utility across 25%, 50%, 75% budgets; retain a physical expected-information and horizon rank as an anchor. On both test cohorts use the training weighted median threshold and also report exact 50% budgets. Compare original and external policies on the new backend.",
+  "training": "Generate parent training joints with original backbone out-of-fold forecasts and six patient-disjoint parent-head refits. Cross-fit the combined new report law over three original training folds to generate policy features and labels. Refit the head on all training rows. Full training: 96 Adam updates, small: 64, lr .025. Read CRPS/3.104 + .65 Brier + .35 joint energy + .035 panel NLL + .018 parameter L2. Four rotating scrambled Sobol tables, with differentiable regime weights in the energy. Three frozen schedules/seeds 1204,4921,7351. No stage strength or architecture selection by validation scores.",
+  "evaluation": "Primary final vs MTGP and NCDSSM-NL read CRPS with Holm adjustment. Secondary B1-B5, MAE, blind CRPS, read rate and budget curves. Reuse 4000 paired patient bootstrap draws and common-backend selector comparisons. Compare the verified frozen parent and last stage5. Final candidate is fixed before scoring."
+}
