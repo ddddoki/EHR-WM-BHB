@@ -1,0 +1,36 @@
+{
+  "model": "parent_plus_frozen_M5",
+  "scores_row": "anchor",
+  "chosen_after_replay": true,
+  "parent": "bhb_six_revision_20261205/main",
+  "panel_calibration": "bhb_conditional_pool_20261205/M5",
+  "task_A": "parent mainA",
+  "policy": "parent main policy",
+  "task_B": "train_response.py level 1",
+  "checkpoints": [
+    {
+      "seed": 1204,
+      "parent_file": "bhb_six_revision_20261205/1204-freeze.pt",
+      "parent_sha256": "81cc1bcc81a3f8bdf4a0279c685baafd1aa7eb7e15130e7f65e5ca8e3e38e0e8",
+      "panel_file": "bhb_conditional_pool_20261205/1204-pool.pt",
+      "panel_sha256": "a2b2faa0c0b6a79707d9ddf2a5ee5a34908eb6e3ecd8fde246bde53826d88f52",
+      "panel_state_key": "report/calibration"
+    },
+    {
+      "seed": 4921,
+      "parent_file": "bhb_six_revision_20261205/4921-freeze.pt",
+      "parent_sha256": "c256121777bc6091e8d49dff68b1d1a369a98946e12418cfcc2b02c3715dc95d",
+      "panel_file": "bhb_conditional_pool_20261205/4921-pool.pt",
+      "panel_sha256": "1e82fdb1373f6e767029965ada94a75e7195ae64c77f9f4186f98ad7a165f592",
+      "panel_state_key": "report/calibration"
+    },
+    {
+      "seed": 7351,
+      "parent_file": "bhb_six_revision_20261205/7351-freeze.pt",
+      "parent_sha256": "f5dfa0e17dbcbf842dc16df8b8f9248911c6ba01b88208b7ab1fbb6c7bbb98ac",
+      "panel_file": "bhb_conditional_pool_20261205/7351-pool.pt",
+      "panel_sha256": "73397e7a973772c03e08a482f18d87b519fdcef1d62e73a0e59319f6b62996f3",
+      "panel_state_key": "report/calibration"
+    }
+  ]
+}

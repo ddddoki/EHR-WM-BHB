@@ -114,3 +114,7 @@ CircuITS 预测电解质与未来血酮的联合分布，EDDI 在报告揭示前
 ## 冻结 anchor 的门控诊断与两项基线比较 · 2026-12-05
 
 [分模块复评和旧权重诊断](experiments/bhb_against_anchor_20261205/results/实验报告.md) · [读后 CRPS 对 MTGP、Brier 对 GRU-D](experiments/bhb_against_anchor_20261205/results/baseline_gaps.csv)
+
+## 按外层误差修订 M2 与 M4 · 2026-12-05
+
+[十折读出器与三种子复评](experiments/bhb_error_strata_20261205/results/实验报告.md) · [两项基线差距](experiments/bhb_error_strata_20261205/results/baseline_gaps.csv) · [患者分组汇总](experiments/bhb_error_strata_20261205/results/error_groups.csv)
