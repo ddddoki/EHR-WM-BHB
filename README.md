@@ -118,3 +118,7 @@ CircuITS 预测电解质与未来血酮的联合分布，EDDI 在报告揭示前
 ## 按外层误差修订 M2 与 M4 · 2026-12-05
 
 [十折读出器与三种子复评](experiments/bhb_error_strata_20261205/results/实验报告.md) · [两项基线差距](experiments/bhb_error_strata_20261205/results/baseline_gaps.csv) · [患者分组汇总](experiments/bhb_error_strata_20261205/results/error_groups.csv)
+
+## 统一 M1 与四个百万参数增量模块 · 2026-12-05
+
+[分模块实验报告](experiments/bhb_unified_heads_20261205/results/实验报告.md) · [全量评分](experiments/bhb_unified_heads_20261205/results/scores.csv) · [患者配对区间](experiments/bhb_unified_heads_20261205/results/paired.csv)
