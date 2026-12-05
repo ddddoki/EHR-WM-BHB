@@ -110,3 +110,7 @@ CircuITS 预测电解质与未来血酮的联合分布，EDDI 在报告揭示前
 ## 从额外遮挡窗口学习血酮报告响应 · 2026-12-05
 
 [五项评测、同预算选报与基线](experiments/bhb_latent_response_20261205/results/实验报告.md) · [患者配对区间](experiments/bhb_latent_response_20261205/results/paired.csv)
+
+## 冻结 anchor 的门控诊断与两项基线比较 · 2026-12-05
+
+[分模块复评和旧权重诊断](experiments/bhb_against_anchor_20261205/results/实验报告.md) · [读后 CRPS 对 MTGP、Brier 对 GRU-D](experiments/bhb_against_anchor_20261205/results/baseline_gaps.csv)
