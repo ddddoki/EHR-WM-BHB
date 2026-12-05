@@ -1,0 +1,18 @@
+{
+  "experiment": "bhb_conditional_pool_20261205",
+  "parent": "bhb_six_revision_20261205/main",
+  "previous": "bhb_robust_panel_20261205/revised, e94facc15178d10178f14f3bd23e6f56801e0c5e",
+  "seeds": [
+    1204,
+    4921,
+    7351
+  ],
+  "data": "Original fold 0. A uses all 749 distinct natural/masked training windows (267 patients). Conditional panel training uses all 147 windows (102 patients). Patient then endpoint then window weights. Develop and already examined outer splits are descriptive and scored separately.",
+  "M1": "80% frozen parent A distribution plus 20% empirical residual distribution learned on raw backbone OOF predictions. Seven equiprobable log-residual quantiles, shrunk by history density group with a 40-patient-equivalent pooled prior and smoothed by a log Gaussian kernel. B blind marginal fixed.",
+  "M2": "Two regularized coefficients calibrate the magnitude of the parent electrolyte update on the log signal-to-noise scale as a function of report-to-target time; fit read CRPS.",
+  "M4": "With M2 fixed, add a bounded correlation along the direction separating the four projected panel branch means. Its scale varies with log-BHB location relative to the risk threshold. Fit read CRPS and Brier against the preceding module with a smooth worst-training-fold loss and ridge.",
+  "M5": "Affine calibration in the null direction orthogonal to whitened parent branch means and BHB loadings. Translate toward fresh historical electrolytes, change conditional dispersion, and shear along the informative panel axes. Transform all centers, covariances and BHB cross-covariances consistently. Skip numerically full-rank cases. Fit patient-weighted joint energy plus panel likelihood. Check that conditioning on the same panel preserves the entire M2+M4 posterior. This property covers B2 and B4.",
+  "M3": "Anchored selection score: 65% training-percentile frozen parent policy, 35% bagged ridge estimate of signed gain. Covariates include prospective variance of posterior log-BHB means, time, risk proximity and sparsity. Fit three heads on pairs of training folds using cross-fitted read gains; out-of-fold policy scores calibrate the threshold. Report old and new policies on identical posterior and fixed-budget curves.",
+  "schedule": "3 training folds cross-fit M2/M4 for M3 labels conditional on OOF backbone predictions and six patient-exclusive parent readout refits. Fit final M2 and M4 on all 147 training windows, then M5 on all 147. 85/85/84 Adam steps, lr=.03. Four rotating 262144-pair scrambled Sobol grids for full joint energy; chunk on memory pressure. Seven comparable external methods. Freeze and score without validation-based retuning.",
+  "metrics": "Natural read CRPS primary vs MTGP and NCDSSM-NL, Holm across the two tests per cohort. B1-B5, exact 50% budget, read/blind MAE or CRPS as applicable, coverage/width and budget curves. 4000 paired patient bootstrap draws. B1-B5 at point estimates also relative to last robust run and original main."
+}

@@ -1,0 +1,46 @@
+{
+  "parent_and_previous_cells": 42,
+  "max_error": 0.0,
+  "bootstrap_draws": 4000,
+  "seeds": [
+    {
+      "seed": 1204,
+      "seconds": 83.7204087418504,
+      "peak_mib": 8660.88037109375,
+      "post_invariance_max_error": 1.4988010832439613e-15,
+      "train_A_people": 267,
+      "train_A_views": 841,
+      "train_B_windows": 147,
+      "train_B_people": 102,
+      "train_null_fraction": 1.0,
+      "checkpoint_sha256": "a2b2faa0c0b6a79707d9ddf2a5ee5a34908eb6e3ecd8fde246bde53826d88f52",
+      "device": "NVIDIA L20"
+    },
+    {
+      "seed": 4921,
+      "seconds": 83.79253155179322,
+      "peak_mib": 8660.88037109375,
+      "post_invariance_max_error": 2.220446049250313e-15,
+      "train_A_people": 267,
+      "train_A_views": 841,
+      "train_B_windows": 147,
+      "train_B_people": 102,
+      "train_null_fraction": 1.0,
+      "checkpoint_sha256": "1e82fdb1373f6e767029965ada94a75e7195ae64c77f9f4186f98ad7a165f592",
+      "device": "NVIDIA L20"
+    },
+    {
+      "seed": 7351,
+      "seconds": 84.2041775463149,
+      "peak_mib": 8660.88037109375,
+      "post_invariance_max_error": 2.4424906541753444e-15,
+      "train_A_people": 267,
+      "train_A_views": 841,
+      "train_B_windows": 147,
+      "train_B_people": 102,
+      "train_null_fraction": 1.0,
+      "checkpoint_sha256": "73397e7a973772c03e08a482f18d87b519fdcef1d62e73a0e59319f6b62996f3",
+      "device": "NVIDIA L20"
+    }
+  ]
+}
