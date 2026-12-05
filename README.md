@@ -130,3 +130,7 @@ CircuITS 预测电解质与未来血酮的联合分布，EDDI 在报告揭示前
 ## 稀疏病历的化验轨迹迁移与五项复评
 
 [实验与误差分解](experiments/bhb_cohort_revision_20261205/results/实验报告.md) · [固定 M1 的五项比较](experiments/bhb_cohort_revision_20261205/results/retained_five_benches.csv) · [配对区间](experiments/bhb_cohort_revision_20261205/results/retained_paired.csv)
+
+## 三个 M1 等权融合的固定组合
+
+[固定组合与评测](experiments/bhb_fixed_three_prior_20261205/results/实验报告.md) · [两组五项比较](experiments/bhb_fixed_three_prior_20261205/results/five_benches.csv) · [配对区间](experiments/bhb_fixed_three_prior_20261205/results/paired.csv)

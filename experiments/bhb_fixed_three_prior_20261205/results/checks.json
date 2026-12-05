@@ -1,0 +1,20 @@
+{
+  "cohorts": {
+    "dev": {
+      "A_patients": 69,
+      "B_patients": 25,
+      "B_targets": 28,
+      "B_windows": 38,
+      "M3_reallocated_weight": 0.0
+    },
+    "outer": {
+      "A_patients": 84,
+      "B_patients": 30,
+      "B_targets": 31,
+      "B_windows": 47,
+      "M3_reallocated_weight": 0.0
+    }
+  },
+  "paired_bootstraps": 4000,
+  "checked": "archived three-seed pooled A, previous literal composition, matched baseline rows, Brier per case, exact budget in each bootstrap sample"
+}
