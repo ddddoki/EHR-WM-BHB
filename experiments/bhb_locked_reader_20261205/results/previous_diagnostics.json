@@ -1,0 +1,26 @@
+{
+  "dev": {
+    "m2_read_loss_increase": 0.24576560075106368,
+    "m3_budget_swapped": 0.1266666666666667,
+    "m3_gained_from_entrants": 0.018649730999979384,
+    "m3_removed_gain": 0.007146597083252405,
+    "m5_energy_increase": 0.06198663799068305,
+    "m5_njNLL_increase": 0.18405824479573196,
+    "high_default_Brier": 0.5464201364500378,
+    "high_old_M4_Brier": 0.5769918351407578,
+    "low_default_Brier": 0.0828748637531437,
+    "low_old_M4_Brier": 0.12569860491705406
+  },
+  "outer": {
+    "m2_read_loss_increase": 0.1183881433065604,
+    "m3_budget_swapped": 0.1851851851851852,
+    "m3_gained_from_entrants": 0.02927861874551485,
+    "m3_removed_gain": 0.029704904851067363,
+    "m5_energy_increase": 0.03529267095819384,
+    "m5_njNLL_increase": 0.22435022603477542,
+    "high_default_Brier": 0.3704787262680675,
+    "high_old_M4_Brier": 0.3923761223166973,
+    "low_default_Brier": 0.06125937333939957,
+    "low_old_M4_Brier": 0.1500178484569513
+  }
+}

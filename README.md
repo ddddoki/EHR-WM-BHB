@@ -122,3 +122,7 @@ CircuITS 预测电解质与未来血酮的联合分布，EDDI 在报告揭示前
 ## 统一 M1 与四个百万参数增量模块 · 2026-12-05
 
 [分模块实验报告](experiments/bhb_unified_heads_20261205/results/实验报告.md) · [全量评分](experiments/bhb_unified_heads_20261205/results/scores.csv) · [患者配对区间](experiments/bhb_unified_heads_20261205/results/paired.csv)
+
+## 固定 M1 和默认读报器的四模块复评
+
+[五项比较](experiments/bhb_locked_reader_20261205/results/实验报告.md) · [评分表](experiments/bhb_locked_reader_20261205/results/five_benches.csv) · [配对区间](experiments/bhb_locked_reader_20261205/results/paired.csv)
