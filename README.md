@@ -106,3 +106,7 @@ CircuITS 预测电解质与未来血酮的联合分布，EDDI 在报告揭示前
 ## 校准电解质时保护血酮后验 · 2026-12-05
 
 [分模块结果与七种外部基线](experiments/bhb_conditional_pool_20261205/results/实验报告.md) · [患者配对区间](experiments/bhb_conditional_pool_20261205/results/paired.csv)
+
+## 从额外遮挡窗口学习血酮报告响应 · 2026-12-05
+
+[五项评测、同预算选报与基线](experiments/bhb_latent_response_20261205/results/实验报告.md) · [患者配对区间](experiments/bhb_latent_response_20261205/results/paired.csv)
