@@ -3,7 +3,7 @@ from pathlib import Path
 import hashlib,json,shutil,subprocess
 SRC=Path(__file__).resolve().parent;ROOT=SRC.parents[4];NAME=SRC.name
 OUT=ROOT/"现在的研究工作"/"实验结果"/NAME;REPO=ROOT/"tmp"/NAME/"public-checkout"
-PUBLIC=("实验报告.md","five_benches.csv","read_crps.csv","paired.csv","checks.json","energy_checks.csv","paired_improvement.png")
+PUBLIC=("实验报告.md","cohort_flow.csv","five_benches.csv","read_crps.csv","paired.csv","checks.json","energy_checks.csv","paired_improvement.png")
 CODE=("protocol.json","export_member.py","ensemble.py","run_fixed.py","parent_reference.py","circuit_reference.py","score_fixed.py","report.py","publish.py")
 def git(*args):return subprocess.check_output(["git","-C",str(REPO),*args])
 def main():

@@ -1,0 +1,4 @@
+split,assigned_patients,all_windows,B1_patients,B1_windows,B1_targets,complete_panel_patients,complete_panel_windows,report_then_target_patients,report_then_target_windows,natural_patients,natural_windows,natural_targets,natural_high_patients
+train,590,6090,267,749,359,202,434,124,213,102,147,104,31
+dev,148,1646,69,224,105,47,106,28,54,25,38,28,5
+outer,184,1940,84,237,111,66,134,36,67,30,47,31,7
