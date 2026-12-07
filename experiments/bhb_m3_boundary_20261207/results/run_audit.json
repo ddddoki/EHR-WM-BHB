@@ -1,0 +1,33 @@
+{
+  "ck_hash": "0a0752e830fcef0b3593a3e41a9996c29a4a3f3622248d508bf9ad137aa5ea69",
+  "blind_hash": "97f2ac8abc2fbe832d99325335972466412fef0a9819b17ac156a1ed85f51888",
+  "alpha": 0.685738868488486,
+  "fold_alpha": [
+    0.4425457088663884,
+    0.7675973269740192,
+    0.6997417164777748
+  ],
+  "diagnostics": {
+    "old": {
+      "mass": 0.03333333333333333,
+      "added_gain": 0.009742918753257295,
+      "removed_gain": -0.005268669868953283,
+      "affected_patients": 3
+    },
+    "MTGP": {
+      "mass": 0.05,
+      "added_gain": 0.011475909868814856,
+      "removed_gain": 0.004130636390848072,
+      "affected_patients": 5
+    }
+  },
+  "patients": 30,
+  "windows": 47,
+  "targets": 31,
+  "platform": "win32",
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "gpu": "0",
+  "peak_gpu_MiB": 14.85107421875,
+  "torch_version": "2.9.1+cu128",
+  "seconds": 9.325264099985361
+}

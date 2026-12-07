@@ -1,0 +1,15 @@
+{
+  "cohort": "archived MIMIC-IV fold 0, natural 72 h BHB absence, outer only",
+  "reader": "bhb_fixed_three_prior_20261205 frozen three-member M1+M2",
+  "seeds": [1204, 4921, 7351],
+  "protected_tail_mass": 0.35,
+  "max_boundary_mix": 0.50,
+  "rank_temperature": 0.18,
+  "mix_penalty": 0.05,
+  "pair_gain_cap": 1.0,
+  "pair_loss": "patient-weighted pairwise logistic, exclude within-patient pairs, emphasize absolute gain differences capped at 1 mmol/L",
+  "selection": "single predetermined specification; final convex mixing coefficient fitted once to training patient OOF gains",
+  "budget": 0.5,
+  "bootstrap_replicates": 4000,
+  "bootstrap_seed": 20261204
+}
