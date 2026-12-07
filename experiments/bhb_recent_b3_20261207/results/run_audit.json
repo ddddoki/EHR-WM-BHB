@@ -1,0 +1,22 @@
+{
+  "outer": {
+    "patients": 30,
+    "windows": 47,
+    "endpoints": 31
+  },
+  "patient_bootstraps": 4000,
+  "budget": 0.5,
+  "observed_references_match": true,
+  "fresh_training_matches_archive": {
+    "OracleImitator (CRPS)": {
+      "matched_seeds": 3,
+      "matched_windows": 47
+    },
+    "EIG-Cost (feature max)": {
+      "matched_seeds": 3,
+      "matched_windows": 47
+    }
+  },
+  "forecaster_digest": "48e59f30c5b838e18909f9346198eece31d375f7d1a4020514a6c8d682b83b61",
+  "actmed_repeat_identical": true
+}

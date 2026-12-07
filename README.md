@@ -142,3 +142,7 @@ CircuITS 预测电解质与未来血酮的联合分布，EDDI 在报告揭示前
 ## M3 半预算边界的修订
 
 [同一读报器的七种策略与外层配对差](experiments/bhb_m3_boundary_20261207/results/实验报告.md)
+
+## 外层 B3 的新选报基线复评
+
+[同一读报器下的 ACTMED、EIG-Cost 与 OracleImitator 对照](experiments/bhb_recent_b3_20261207/results/实验报告.md) · [全部配对差](experiments/bhb_recent_b3_20261207/results/outer_b3_pairwise.csv)
