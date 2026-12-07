@@ -1,0 +1,58 @@
+{
+  "both": {
+    "mass": 0.44999999999999996,
+    "windows": 25,
+    "patients": 15,
+    "mean_gain": 0.40596492387465155,
+    "contribution": 0.18268421574359317,
+    "mean_report_to_target_hours": 1.1705761317695471,
+    "mean_history_arrivals": 2.2222222222222223,
+    "fraction_realized_gain_positive": 0.8271604938271605,
+    "mtgp_blind_mean_bhb": 2.668438752905139,
+    "mtgp_fraction_log_variance_removed": 0.16339840926022792,
+    "mtgp_predicted_report_value": 0.10277362722854214
+  },
+  "m3_extra": {
+    "mass": 0.05000000000000006,
+    "windows": 4,
+    "patients": 3,
+    "mean_gain": 0.0032977067589264274,
+    "contribution": 0.00016488533794632157,
+    "mean_report_to_target_hours": 2.9870370373703716,
+    "mean_history_arrivals": 1.3333333333333328,
+    "fraction_realized_gain_positive": 0.5555555555555564,
+    "mtgp_blind_mean_bhb": 2.3128132828265993,
+    "mtgp_fraction_log_variance_removed": 0.07415935376070781,
+    "mtgp_predicted_report_value": 0.0389786316314734
+  },
+  "mtgp_extra": {
+    "mass": 0.05,
+    "windows": 3,
+    "patients": 2,
+    "mean_gain": 0.15662400964380152,
+    "contribution": 0.007831200482190076,
+    "mean_report_to_target_hours": 4.433333333444444,
+    "mean_history_arrivals": 1.6666666666666667,
+    "fraction_realized_gain_positive": 0.6666666666666666,
+    "mtgp_blind_mean_bhb": 2.450600687015585,
+    "mtgp_fraction_log_variance_removed": 0.090168600713007,
+    "mtgp_predicted_report_value": 0.05089723866145318
+  },
+  "default_changed_mass": 0.0,
+  "patients_reallocated": 5,
+  "gap": -0.007666315144243818,
+  "gap_lower": -0.036482170900931976,
+  "gap_upper": 0.020783907135484177,
+  "loo_min": -0.012463106302330162,
+  "loo_max": 0.003455761998229112,
+  "loo_reverse": 1,
+  "patients_favor_mtgp": 2,
+  "patients_favor_m3": 3,
+  "posthoc_without_explicit_time_term": {
+    "score": 0.04096310516383091,
+    "change": -0.02795330511080435,
+    "lower": -0.09263245614707098,
+    "upper": 0.022767960846003677,
+    "moved_mass": 0.13333333333333333
+  }
+}

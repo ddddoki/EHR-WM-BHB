@@ -134,3 +134,7 @@ CircuITS 预测电解质与未来血酮的联合分布，EDDI 在报告揭示前
 ## 三个 M1 等权融合的固定组合
 
 [固定组合与评测](experiments/bhb_fixed_three_prior_20261205/results/实验报告.md) · [两组五项比较](experiments/bhb_fixed_three_prior_20261205/results/five_benches.csv) · [配对区间](experiments/bhb_fixed_three_prior_20261205/results/paired.csv)
+
+## B3 外层选报对照
+
+[六种策略、同一读报器与患者配对差](experiments/bhb_b3_two_selectors_20261207/results/实验报告.md)
