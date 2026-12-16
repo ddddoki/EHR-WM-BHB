@@ -146,3 +146,15 @@ CircuITS 预测电解质与未来血酮的联合分布，EDDI 在报告揭示前
 ## 外层 B3 的新选报基线复评
 
 [同一读报器下的 ACTMED、EIG-Cost 与 OracleImitator 对照](experiments/bhb_recent_b3_20261207/results/实验报告.md) · [全部配对差](experiments/bhb_recent_b3_20261207/results/outer_b3_pairwise.csv)
+
+## VeriWorld · 报告价值预测与配对回放 · 2026-12-16
+
+三轮实验分别检验模型能否利用报告改善预测、准确估计收益，以及在预算内优先选择报告。这三种能力可以分离。BHB 两个评价队列均曾参与模型改进，跨任务评估包含重叠人群，结果仅作探索性分析。
+
+| 轮次 | 研究内容 | 归档 |
+|---|---|---|
+| R1 | BHB 估值校准、误差分解与四档预算 | [报告](experiments/veriworld_20261216_r1/results/实验报告.md) · [原始半预算对照图](experiments/veriworld_20261216_r1/results/figure3) · [代码](experiments/veriworld_20261216_r1/code) |
+| R2 | 乳酸、镁、磷、肌酐复评与更新机制消融 | [报告](experiments/veriworld_20261216_r2/results/实验报告.md) · [跨任务结果](experiments/veriworld_20261216_r2/results/replication.csv) · [代码](experiments/veriworld_20261216_r2/code) |
+| R3 | 价值分解纠偏、自适应更新与同均值对照 | [报告](experiments/veriworld_20261216_r3/results/实验报告.md) · [920 项统计量及区间](experiments/veriworld_20261216_r3/results/metrics.csv) · [代码](experiments/veriworld_20261216_r3/code) |
+
+每轮的 results/SHA256.json 覆盖该轮代码和汇总文件。各轮报告可直接从公开统计量重建。完整回放另需获授权的 MIMIC-IV 环境与冻结模型。

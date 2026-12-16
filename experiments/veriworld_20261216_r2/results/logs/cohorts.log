@@ -1,0 +1,10 @@
+filtered 1819 BHB subjects, sorted 34803066 events
+task 4 train 28 dev 9 test 16
+task 7 train 11134 dev 1629 test 3235
+task 8 train 2472 dev 323 test 674
+task 9 train 2451 dev 329 test 696
+task 24 train 1869 dev 297 test 543
+task 27 train 20721 dev 2945 test 5958
+task 28 train 9190 dev 1282 test 2614
+task 29 train 9535 dev 1331 test 2718
+done

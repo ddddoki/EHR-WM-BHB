@@ -1,0 +1,20 @@
+{
+  "code/cohorts.cpp": "7aca510efed659a5b73e6463fff16d66548bc38f4bcfec88298c2d1cfdaaeb3a",
+  "code/collect.py": "4751b2d0eab643e81acd06c896e66372fe87666f77a720f05d86a09c7655c36d",
+  "code/evaluate.py": "293e332bae9bfd19504f0a0bf10877e8ead779cf098ea6c6bec4cdc243f0ebca",
+  "code/extras.py": "a60f44ce8e65f36f06eb805ecbf9c185d0a1f563a04ec05274418849285a7173",
+  "code/flags.cpp": "4aa716c27275cd6c9645717b7c07456d7dc7cb7b29cdd70a9a8832340d0787cd",
+  "code/README.md": "56b1abc719d5a94cd40b0c0bd0d2aed0e631196c48b3b2f3d2afeb5fd35a1cd0",
+  "code/report.py": "04c0e52e4e5ccb7c110e547cf4c5f63521e7beda2642939c20663df608f76b53",
+  "code/scan.cpp": "c62cb0be0d17291573d26e53b9564689fe881e0cefd221a6239fcfdfc6edde52",
+  "code/sensitivity.py": "17bdef4ca1ea6596383b5cd2fa3d2fcd48ca6643dbb7b77fc5a67569f4cc89ad",
+  "code/stats.py": "f59c13c613766ef4eb42706b74fefb9b151052228b44066e608c7050e9e46f65",
+  "code/world.py": "868596729380811a06ce3e375d5e4b584bafd7e17a2eca437a26059f6f9f0d09",
+  "results/all_metrics.csv": "fb40a33cec3cc81a0ff0ac61d0ee8848e88fb7506165cce95e319ff0bb01c8ce",
+  "results/logs/aggregate.json": "f13c62aa3aea2149ffd4df63e59525f411c48993c88d7b17c4ad07b89275abd7",
+  "results/logs/cohorts.log": "1631525bcc0ee45c3e5d88ccb1b6e6f8ef0a7d7548bb02c5735aab32c9180c5f",
+  "results/logs/sensitivity.json": "af65772d0d67ab424f258ebece38c5dbcc97d544e25672089ed6f86ad99737fc",
+  "results/policy.csv": "7c24285316c5b090c2c08ce5b5469338b901f4c55e233e0223a7cb6ad2b4b055",
+  "results/replication.csv": "cf3256eff643c5f2e0f396d96e749dcb3c61691e510d729a4e9afe77bade2b5f",
+  "results/实验报告.md": "d9b6b1bd5df71d097e28e72a8d588bb6f4eb69df050754cb457bc456ed07b069"
+}
