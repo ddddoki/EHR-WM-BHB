@@ -188,3 +188,9 @@ CircuITS 预测电解质与未来血酮的联合分布，EDDI 在报告揭示前
 同一预算条件评分层在原版冻结读报器上取得四档高于论文对照的点估计。相对历史最高值前三档并列，75% 略低。配对区间均跨零，更换读报器后未保持优势。更正此前的四分之一预算比较，R3 单残差排序的 0.11482 高于历史校正的 0.11364。
 
 [实验报告](experiments/veriworld_budget_adaptive_20261217_v1/results/实验报告.md) · [跨预算图](experiments/veriworld_budget_adaptive_20261217_v1/results/budget.png) · [逐档对照](experiments/veriworld_budget_adaptive_20261217_v1/results/support_frozen_tests.csv) · [评分函数](experiments/veriworld_budget_adaptive_20261217_v1/code/selector.py) · [复现说明](experiments/veriworld_budget_adaptive_20261217_v1/code)
+
+## VeriWorld · 选读与全读的配对比较 · 2026-12-17
+
+在原有 BHB 验证窗口中，50% 选读与全读的平均 CRPS 分别为 0.95666 和 0.96178 mmol/L。全读减选读的配对差为 0.00512（95% 区间 −0.05488 至 0.03870）。读取后 CRPS 升高的患者加权比例在选中组为 6.7%，跳过组为 53.3%。本次事后分析不能证明选读优于或非劣于全读。
+
+[实验报告](experiments/veriworld_full_read_audit_20261217_v1/results/实验报告.md) · [结果图](experiments/veriworld_full_read_audit_20261217_v1/results/selective_vs_full.png) · [配对区间](experiments/veriworld_full_read_audit_20261217_v1/results/paired.csv) · [复核代码](experiments/veriworld_full_read_audit_20261217_v1/code)
