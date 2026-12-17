@@ -1,0 +1,11 @@
+{
+  "budget_grid_size": 999,
+  "max_absolute_difference": 1.6653345369377348e-16,
+  "all_rankings_identical": true,
+  "budgets_scored": [
+    10,
+    25,
+    50,
+    75
+  ]
+}

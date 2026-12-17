@@ -1,0 +1,4 @@
+reader,lower_budget,higher_budget,removed_mass,lower,upper
+compact,10,25,0.0,0.0,0.0
+compact,25,50,0.0,0.0,0.0
+compact,50,75,0.0,0.0,0.016666666666666836

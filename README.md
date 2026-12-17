@@ -182,3 +182,9 @@ CircuITS 预测电解质与未来血酮的联合分布，EDDI 在报告揭示前
 在 BHB 固定读报器的 25% 预算回放中，历史信息校正的收益为 0.11364，先验四分位距排序为 0.11258。配对差异区间跨零，更换读报器后未保持领先。各条规则单独评估，包含预算优化、机制消融和模拟精度检查。
 
 [实验报告](experiments/veriworld_quarter_20261217_v1/results/实验报告.md) · [对比图](experiments/veriworld_quarter_20261217_v1/results/quarter.png) · [机制消融](experiments/veriworld_quarter_20261217_v1/results/alignment.csv) · [复核](experiments/veriworld_quarter_20261217_v1/results/sensitivity.csv) · [复现代码](experiments/veriworld_quarter_20261217_v1/code)
+
+## VeriWorld · 统一预算自适应排序 · 2026-12-17
+
+同一预算条件评分层在原版冻结读报器上取得四档高于论文对照的点估计。相对历史最高值前三档并列，75% 略低。配对区间均跨零，更换读报器后未保持优势。更正此前的四分之一预算比较，R3 单残差排序的 0.11482 高于历史校正的 0.11364。
+
+[实验报告](experiments/veriworld_budget_adaptive_20261217_v1/results/实验报告.md) · [跨预算图](experiments/veriworld_budget_adaptive_20261217_v1/results/budget.png) · [逐档对照](experiments/veriworld_budget_adaptive_20261217_v1/results/support_frozen_tests.csv) · [评分函数](experiments/veriworld_budget_adaptive_20261217_v1/code/selector.py) · [复现说明](experiments/veriworld_budget_adaptive_20261217_v1/code)

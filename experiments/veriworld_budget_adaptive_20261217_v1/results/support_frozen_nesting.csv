@@ -1,0 +1,4 @@
+reader,lower_budget,higher_budget,removed_mass,lower,upper
+frozen,10,25,0.0,0.0,0.049999999999999996
+frozen,25,50,0.0,0.0,0.033333333333333326
+frozen,50,75,0.0,0.0,0.0
