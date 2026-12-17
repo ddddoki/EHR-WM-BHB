@@ -170,3 +170,9 @@ CircuITS 预测电解质与未来血酮的联合分布，EDDI 在报告揭示前
 比较 VeriWorld 直接估值、EHR-WM 和 Health-WM 任务适配版及现有基线。原外层验证与 132 人五折内部验证使用不同读报器，五折包含原外层患者。另对不提供未来采血时间的乳酸和镁任务重新训练三种骨干网络。
 
 [实验报告](experiments/veriworld_wm_20261217_v1/results/实验报告.md) · [预算曲线](experiments/veriworld_wm_20261217_v1/results/selection.pdf) · [四档预算与配对差](experiments/veriworld_wm_20261217_v1/results/budget_runs.csv) · [较大样本任务](experiments/veriworld_wm_20261217_v1/results/larger_tasks.csv) · [复现说明](experiments/veriworld_wm_20261217_v1/code/README.md)
+
+## VeriWorld · CRPS 估值与互信息融合 · 2026-12-17
+
+同一个冻结读报器下，按预期 CRPS 降幅直接排序在 BHB 全预算平均收益上居首。取两种百分位中的较大值在半预算下得到最高点估计，与原版的配对差异区间跨零。另报告训练折外权重、逐一剔除、紧凑版和其他指标的复评。
+
+[实验报告](experiments/veriworld_mi_fusion_20261217_v1/results/实验报告.md) · [预算曲线与配对差](experiments/veriworld_mi_fusion_20261217_v1/results/fusion.png) · [BHB 汇总](experiments/veriworld_mi_fusion_20261217_v1/results/bhb.csv) · [半预算邻域](experiments/veriworld_mi_fusion_20261217_v1/results/neighborhood.csv) · [复现代码](experiments/veriworld_mi_fusion_20261217_v1/code)
