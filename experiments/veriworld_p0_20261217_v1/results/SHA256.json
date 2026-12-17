@@ -1,0 +1,16 @@
+{
+  "code/evaluate.py": "293e332bae9bfd19504f0a0bf10877e8ead779cf098ea6c6bec4cdc243f0ebca",
+  "code/figure.py": "25e613bca46e04fcea12b6d5dc407efe36bc3bb242bf1da709f97654dd2120d4",
+  "code/match.py": "3f94c232dff378d5eb9314898e70796bb6b5efccdb1175facd32413be462d09f",
+  "code/paired.py": "f912b5748b472d94afa5cb36a5f9ece2ab87b769bd50138cf5389839f00e828b",
+  "code/README.md": "d036c9654b102cbc0b05cc1183b2e154abc0ed610bc9c2c754e20a4ea2513d51",
+  "code/synthetic.py": "83840516c6e0307cc9ab154cd45e24252262a657feee0c4060e32c71b8cb244e",
+  "code/world.py": "00e6a2d29e4b03d3991cd8e2544c47b631b736fe0f369fbb5ee5b252b9ac34d5",
+  "results/coverage.csv": "aad8abd20a24acacf53138b9011064731cbd72eb300cbd7c061fabeb5ce311cb",
+  "results/regret.csv": "f2198a5334ab488d3a57e1c679e558c97f0115100709f202d510fbf67f76b4d1",
+  "results/synthetic.csv": "1c1065c73b605d58a1506c4a55eff37f3c0a19d744b31cb0f2f81421aada5f20",
+  "results/timing.csv": "49bc6a903c559d4d6532fc083b7b5490f6f9be321021f8f403bebbbb51168d3e",
+  "results/timing.pdf": "d7d336b5817f75f7ea5a58b3f5e04146a459daaf8d092f8f793b286786aed5fd",
+  "results/timing.png": "0f0d8e6d3a84f3aae046599566d7c9202562c8ad0aa22a51ef4d86c3c0d8945c",
+  "results/实验报告.md": "3a4ddddf92c935ed31ef455eda0c6700579209219a96d47c0523451b41251948"
+}

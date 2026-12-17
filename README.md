@@ -158,3 +158,9 @@ CircuITS 预测电解质与未来血酮的联合分布，EDDI 在报告揭示前
 | R3 | 价值分解纠偏、自适应更新与同均值对照 | [报告](experiments/veriworld_20261216_r3/results/实验报告.md) · [920 项统计量及区间](experiments/veriworld_20261216_r3/results/metrics.csv) · [代码](experiments/veriworld_20261216_r3/code) |
 
 每轮的 results/SHA256.json 覆盖该轮代码和汇总文件。各轮报告可直接从公开统计量重建。完整回放另需获授权的 MIMIC-IV 环境与冻结模型。
+
+## VeriWorld · 未来采血时间与合成真值检验 · 2026-12-17
+
+移除未来目标采血时间后，读取报告仍改善乳酸和镁预测。半预算下，按 V 排序相对随机读取的增益在镁上为正，乳酸区间跨零。合成回放检验了两类误差的抵消、正交扰动和预算阈值附近的排序损失。
+
+[实验报告](experiments/veriworld_p0_20261217_v1/results/实验报告.md) · [半预算对照图](experiments/veriworld_p0_20261217_v1/results/timing.pdf) · [临床回放](experiments/veriworld_p0_20261217_v1/results/timing.csv) · [合成检验](experiments/veriworld_p0_20261217_v1/results/regret.csv) · [复现代码](experiments/veriworld_p0_20261217_v1/code)
