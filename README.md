@@ -194,3 +194,10 @@ CircuITS 预测电解质与未来血酮的联合分布，EDDI 在报告揭示前
 在原有 BHB 验证窗口中，50% 选读与全读的平均 CRPS 分别为 0.95666 和 0.96178 mmol/L。全读减选读的配对差为 0.00512（95% 区间 −0.05488 至 0.03870）。读取后 CRPS 升高的患者加权比例在选中组为 6.7%，跳过组为 53.3%。本次事后分析不能证明选读优于或非劣于全读。
 
 [实验报告](experiments/veriworld_full_read_audit_20261217_v1/results/实验报告.md) · [结果图](experiments/veriworld_full_read_audit_20261217_v1/results/selective_vs_full.png) · [配对区间](experiments/veriworld_full_read_audit_20261217_v1/results/paired.csv) · [复核代码](experiments/veriworld_full_read_audit_20261217_v1/code)
+
+## 2026-12-18 · VeriWorld 四指标预算自适应回放
+
+在前 72 小时无同项结果的条件下，镁在四个预算点相对随机读取的逐点 95% 区间均高于零。允许近期结果时，乳酸、镁和磷酸盐也达到这一条件，肌酐在 25% 至 75% 三个预算点低于随机。完整模型相对直接按 V 排序的 32 个配对区间均包含零。BHB 本轮没有通过独立性核验的新增患者。
+
+[实验报告](experiments/veriworld_p0_expand_20261218_v1/results/实验报告.md) · [预算曲线](experiments/veriworld_p0_expand_20261218_v1/results/budgets.svg) · [完整结果](experiments/veriworld_p0_expand_20261218_v1/results/results.csv) · [复现代码](experiments/veriworld_p0_expand_20261218_v1/code)
+
