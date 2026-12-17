@@ -176,3 +176,9 @@ CircuITS 预测电解质与未来血酮的联合分布，EDDI 在报告揭示前
 同一个冻结读报器下，按预期 CRPS 降幅直接排序在 BHB 全预算平均收益上居首。取两种百分位中的较大值在半预算下得到最高点估计，与原版的配对差异区间跨零。另报告训练折外权重、逐一剔除、紧凑版和其他指标的复评。
 
 [实验报告](experiments/veriworld_mi_fusion_20261217_v1/results/实验报告.md) · [预算曲线与配对差](experiments/veriworld_mi_fusion_20261217_v1/results/fusion.png) · [BHB 汇总](experiments/veriworld_mi_fusion_20261217_v1/results/bhb.csv) · [半预算邻域](experiments/veriworld_mi_fusion_20261217_v1/results/neighborhood.csv) · [复现代码](experiments/veriworld_mi_fusion_20261217_v1/code)
+
+## VeriWorld · 四分之一预算下的排序与价值校正 · 2026-12-17
+
+在 BHB 固定读报器的 25% 预算回放中，历史信息校正的收益为 0.11364，先验四分位距排序为 0.11258。配对差异区间跨零，更换读报器后未保持领先。各条规则单独评估，包含预算优化、机制消融和模拟精度检查。
+
+[实验报告](experiments/veriworld_quarter_20261217_v1/results/实验报告.md) · [对比图](experiments/veriworld_quarter_20261217_v1/results/quarter.png) · [机制消融](experiments/veriworld_quarter_20261217_v1/results/alignment.csv) · [复核](experiments/veriworld_quarter_20261217_v1/results/sensitivity.csv) · [复现代码](experiments/veriworld_quarter_20261217_v1/code)
