@@ -164,3 +164,9 @@ CircuITS 预测电解质与未来血酮的联合分布，EDDI 在报告揭示前
 移除未来目标采血时间后，读取报告仍改善乳酸和镁预测。半预算下，按 V 排序相对随机读取的增益在镁上为正，乳酸区间跨零。合成回放检验了两类误差的抵消、正交扰动和预算阈值附近的排序损失。
 
 [实验报告](experiments/veriworld_p0_20261217_v1/results/实验报告.md) · [半预算对照图](experiments/veriworld_p0_20261217_v1/results/timing.pdf) · [临床回放](experiments/veriworld_p0_20261217_v1/results/timing.csv) · [合成检验](experiments/veriworld_p0_20261217_v1/results/regret.csv) · [复现代码](experiments/veriworld_p0_20261217_v1/code)
+
+## VeriWorld · 世界模型对照与患者级五折复评 · 2026-12-17
+
+比较 VeriWorld 直接估值、EHR-WM 和 Health-WM 任务适配版及现有基线。原外层验证与 132 人五折内部验证使用不同读报器，五折包含原外层患者。另对不提供未来采血时间的乳酸和镁任务重新训练三种骨干网络。
+
+[实验报告](experiments/veriworld_wm_20261217_v1/results/实验报告.md) · [预算曲线](experiments/veriworld_wm_20261217_v1/results/selection.pdf) · [四档预算与配对差](experiments/veriworld_wm_20261217_v1/results/budget_runs.csv) · [较大样本任务](experiments/veriworld_wm_20261217_v1/results/larger_tasks.csv) · [复现说明](experiments/veriworld_wm_20261217_v1/code/README.md)
