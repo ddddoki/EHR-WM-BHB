@@ -231,3 +231,9 @@ CircuITS 预测电解质与未来血酮的联合分布，EDDI 在报告揭示前
 在 BHB 嵌套回放中检验去除未来采血时间和移除排序组件的影响，在四个其他指标的八项任务上检验四分支预算策略。
 
 [实验报告](experiments/veriworld_p0_20261218_v2/实验报告.md) · [配对比较](experiments/veriworld_p0_20261218_v2/ablate/both/contrasts.csv) · [跨指标结果](experiments/veriworld_p0_20261218_v2/markers/results/gains.csv) · [复现说明](experiments/veriworld_p0_20261218_v2/BUILD.md)
+
+## 2026-12-18 · VeriWorld 未知目标采血时间下的模拟估值与预算门控
+
+比较模拟估值校准、向前积分的 GP、预算入选策略与对应消融。包含配对区间、患者删除敏感性以及表现更好的简单排序对照。
+
+[实验报告](experiments/veriworld_p02_blind_20261218_v1/实验报告.md) · [配对比较](experiments/veriworld_p02_blind_20261218_v1/membership/paired.csv) · [估值误差](experiments/veriworld_p02_blind_20261218_v1/membership/calibration.csv) · [复现说明](experiments/veriworld_p02_blind_20261218_v1/BUILD.md)

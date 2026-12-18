@@ -1,0 +1,7 @@
+# Training-threshold gate and calibration checks
+
+This final exploratory check was motivated by the earlier bootstrap quantile results. All arms reuse the same previously inspected outer folds. No attempt is made to treat the selected candidate as an independently validated winner.
+
+For each of 128 training patient bootstrap fits, learn the two-moment estimator including the forward GP covariate. Find a soft threshold using only the fitted in-bag training scores and weights, requiring the weighted mean logistic inclusion to equal each read budget. The temperature equals one fifth of that fit's weighted score standard deviation. It is fixed without a grid search. At a test point take the mean of these soft inclusion scores across fits. This is a ranking surrogate, not a calibrated clinical probability. Replay still enforces exact held-out quotas. Fixed uses the average of the four inclusion scores as a single cross-budget rule. Mean uses the simple mean predicted utility. Remove simulation, GP and both at source. Compare against the earlier paired controls.
+
+Separately evaluate the CRPS-valued raw and calibrated predictions against each observed forecast gain by patient-weighted mean error and mean squared error. Use only signed expected gain scores, not ordinal ranks or the tilted utility. Compare with the naive constant trained on each outer training fold’s inner OOF gains. All estimates use paired patient resampling.
