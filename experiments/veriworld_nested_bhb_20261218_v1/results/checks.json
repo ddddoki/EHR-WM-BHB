@@ -1,0 +1,16 @@
+[
+  {
+    "reader": "compact",
+    "allocations": 280,
+    "maximum_absolute_difference": 4.371503159461554e-16,
+    "coverage": 194,
+    "patients": 132
+  },
+  {
+    "reader": "large",
+    "allocations": 280,
+    "maximum_absolute_difference": 4.371503159461554e-16,
+    "coverage": 194,
+    "patients": 132
+  }
+]
