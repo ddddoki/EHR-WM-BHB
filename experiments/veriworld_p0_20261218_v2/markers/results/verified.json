@@ -1,0 +1,10 @@
+{
+  "locks_hash": "b4ffe1403bb03cc8fd16f087c2a32b9bf529b849ca537a761fb45b680e57a1a6",
+  "bootstrap": 4000,
+  "checks": 480,
+  "max_prior_diff": 1.6940658945086007e-18,
+  "hashes": {
+    "gains.csv": "b1ca799068dff34a160a6e1aabbee09f1e9dea47be4390c6e67f5b6fadc2648f",
+    "diagnostics.csv": "e57ed2bcf3276b3b09c86baf2424828a877523700809252174f994f1d71eb8db"
+  }
+}

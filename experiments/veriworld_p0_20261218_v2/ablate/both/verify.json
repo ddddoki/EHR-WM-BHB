@@ -1,0 +1,20 @@
+{
+  "archived_values": 120,
+  "max_archive_error": 6.938893903907228e-18,
+  "locks_sha256": "7c4e7ff84574b749a1a99e293b3bdad4f13bbeb2721796dc97b02ee0490111ca",
+  "patients": 132,
+  "windows": 194,
+  "resamples": 4000,
+  "modes": [
+    "known",
+    "blind"
+  ],
+  "peak_MiB": 43,
+  "max_quota_error": 4.440892098500626e-16,
+  "hashes": {
+    "gains.csv": "31da4245bea263023fafa7cef431f59a5d992f82cbad02bdb8fe4609153b8295",
+    "folds.csv": "6e15675a7f5f8226c8ff91c0608ad457ddbf13cad9dd977394dbdcc93b3b1d85",
+    "contrasts.csv": "0c072fd75e7677e532ef38b733436e374b2b4feef518fac66d8aced3b3a25fdd",
+    "reader.csv": "26427db38a271c297d0783f60c6323663e0701be3d610988ef784c11ff636a4f"
+  }
+}

@@ -225,3 +225,9 @@ CircuITS 预测电解质与未来血酮的联合分布，EDDI 在报告揭示前
 在既有 132 名 BHB 患者上固定读报器和四个排序分支，预算门控相对内层选择的固定权重在四档平均增加 0.00847，配对 95% 区间为 [−0.00077, 0.01273]。与平均门控权重相比仅增加 0.00139。另附 14×14 迁移、截断点分析、直接效用学习、原双分支四指标复评和合成数据检验。
 
 [实验报告](experiments/veriworld_budget_mechanism_20261218_v1/results/实验报告.md) · [对照图](experiments/veriworld_budget_mechanism_20261218_v1/results/mechanism.svg) · [配对区间](experiments/veriworld_budget_mechanism_20261218_v1/results/summary.csv) · [四指标复评](experiments/veriworld_budget_mechanism_20261218_v1/results/markers/markers.md) · [复现代码](experiments/veriworld_budget_mechanism_20261218_v1/code)
+
+## 2026-12-18 · VeriWorld 采血时间盲测、组件消融与跨指标迁移
+
+在 BHB 嵌套回放中检验去除未来采血时间和移除排序组件的影响，在四个其他指标的八项任务上检验四分支预算策略。
+
+[实验报告](experiments/veriworld_p0_20261218_v2/实验报告.md) · [配对比较](experiments/veriworld_p0_20261218_v2/ablate/both/contrasts.csv) · [跨指标结果](experiments/veriworld_p0_20261218_v2/markers/results/gains.csv) · [复现说明](experiments/veriworld_p0_20261218_v2/BUILD.md)
