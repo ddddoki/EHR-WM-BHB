@@ -1,0 +1,9 @@
+{
+  "schemes": 16,
+  "rows": 720,
+  "paired_bootstraps": 4000,
+  "reference_points": 256,
+  "max_abs_error": 6.938893903907228e-18,
+  "lock_hash": "7b409c9c0eb04139336a7f4441589450a1677f1511cfd459d171231db0af264b",
+  "peak_MiB": 132
+}
