@@ -1,0 +1,72 @@
+{
+  "primary": "VeriWorld",
+  "reference": "moments_no_gp",
+  "budgets": [
+    0.1,
+    0.25,
+    0.5,
+    0.75
+  ],
+  "contrasts": [
+    "no_sim",
+    "no_magnitude",
+    "no_direction",
+    "stage1",
+    "one_step",
+    "mean_only",
+    "fixed_inner"
+  ],
+  "source": "c3f65148f885aa4e64d67cdb5368d11a836996dd0d1d222b8a6d2314aaebfd60",
+  "upstream": "bed1153d433cc6fb86949b40395103664981eae4d9cb4f14e518e3c414193735",
+  "folds": [
+    {
+      "fold": 0,
+      "seal": "edd28ba3043013a8f0299ab2c734f03f4618f6950a7f47f73d4a58fb49e5aa85",
+      "reader": "ceec9ca0b820de44b7eae979da06cb6a0cb9e7fdbf50d5b38f99e0f3a5c17983",
+      "features": "8d640808f35e18c24a0339b4fd4535dd10292cdd18ad427bb11b18e3efbf0256"
+    },
+    {
+      "fold": 1,
+      "seal": "da538984e0f4a852e68aaf57ad1fcce45ff1223af3a7342a2716da7173f48597",
+      "reader": "9bf737b911740f1297c3b824a76f642147508c62cfa3a83acf0907d9c33f9ab2",
+      "features": "ffa3c9f8373860d70fb65a909db8712505c52153a4b0443c4c4a9e1f12973934"
+    },
+    {
+      "fold": 2,
+      "seal": "fda9434c34a1d2f7bcdff4da134092aefa1e0e287cee5c493daf5b866e0dffdf",
+      "reader": "e8fb06426835b27a8873a605b75e68771b35f71fce9da4c91531de51b1da14b8",
+      "features": "4fc051ff0ca7816551eb7c78d2e7c7e6e9888b1bb77f7bd33e942d12b32121c4"
+    },
+    {
+      "fold": 3,
+      "seal": "b7b092bdd7e2962e3e875fe4674c26154cdcaffe12e08a68151873fc4d22f67d",
+      "reader": "159edec2b9a97f1296db8605c1f074733492e5e7768d62f4c53eab92745b77be",
+      "features": "9a814add2ed412bde9a98cbf2a9bcb16dd430f7a9ee91941dd3c5f55d7407b26"
+    },
+    {
+      "fold": 4,
+      "seal": "123a17e615ea0dc0b4b4b49b7f8aabb7d449630d380a678aca2428aad13936a2",
+      "reader": "5b6684f862d06a0392b6ff795e48a5077e3ab74bd4699c10a48b44629abdb731",
+      "features": "c95dcf12b119d2de743cedfd080dec66d8d7f5c6c78012640cc970c77c6f781b"
+    }
+  ],
+  "bootstrap": 4000,
+  "policies": [
+    "VeriWorld",
+    "mean_only",
+    "fixed_average",
+    "fixed_inner",
+    "no_abs_correction",
+    "no_sim",
+    "no_magnitude",
+    "no_direction",
+    "stage1",
+    "one_step",
+    "raw_with_gate",
+    "no_sim_mean",
+    "V_only",
+    "MI_only",
+    "prior_iqr",
+    "random"
+  ]
+}

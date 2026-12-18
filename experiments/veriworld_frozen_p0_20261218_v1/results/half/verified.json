@@ -1,0 +1,19 @@
+{
+  "locked": "f16a64c33b63c9e41b774c72964a035a0bfeb6449bd77b59a7f31704dd8c0ed6",
+  "replicated": true,
+  "patients": 132,
+  "draws": 135,
+  "windows": 194,
+  "bootstrap": 4000,
+  "lock": "2e8531b02c595c08e59ec2b0529101d9999b75096873e5b0682a25329e7bd0d8",
+  "source": {
+    "half.py": "b63bdc12df772d91037a264fd4255cdf4480e7ea2b6051a2628b5e6c0cce4974",
+    "half_probes.py": "81a86b0d2a8bd0b3e6dd9e747b7ccfbaa0e4372065932082bb4532b6616b273d",
+    "metrics.py": "c0a356f34d996e64edd35afcda8f0bfcdbced98e86d063e5d564bcf740894410"
+  },
+  "hashes": {
+    "paired.csv": "92a0add5362b3905a262857eacdf1d098ae56f4f9bd716b277136daf7f331805",
+    "selection.csv": "2268074e2066ec6adfb00f905fe422aa28badcbf67401a0e94ce7c90676df668",
+    "risk.csv": "d356bc467dce0ed5a09fef668d2fe441f279808c2fc63e151fd4182b8c093ea0"
+  }
+}

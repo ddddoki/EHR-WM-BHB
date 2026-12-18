@@ -1,0 +1,29 @@
+{
+  "checks": 450,
+  "max_difference": 0.0,
+  "max_quota_error": 7.771561172376096e-16,
+  "patients": 132,
+  "draws": 135,
+  "windows": 194,
+  "bootstrap": 4000,
+  "lock": "2e8531b02c595c08e59ec2b0529101d9999b75096873e5b0682a25329e7bd0d8",
+  "source": {
+    "freeze.py": "c3f65148f885aa4e64d67cdb5368d11a836996dd0d1d222b8a6d2314aaebfd60",
+    "ablate.py": "1b26f65486b71cad8134b5688fe9a137ca45f28aa7d17365da3fa1a16c624d9c",
+    "metrics.py": "c0a356f34d996e64edd35afcda8f0bfcdbced98e86d063e5d564bcf740894410",
+    "half_analysis.py": "59bf7ce3322d234efd939fee9e7ecc9120947bc1b40adce932e8e0ecaf5155d5",
+    "reader_controls.py": "ed139720edcfdeb70df4e659037798a806a3e135c8a9af35f07a9d9efe38ed57"
+  },
+  "hashes": {
+    "folds.csv": "df268c1714d095ab2aad5469ee53cadf046d1c5bbaad153b632433e1b06f6c0d",
+    "half_switches.csv": "3945922aad9059b1296629fee2a083eafaf2066f9abc2ee328526620d38bbe3e",
+    "paired.csv": "d51b3fd8a12842277d785336412516b34674f5da6cfbed4f38c5f66f175d319d",
+    "simultaneous.csv": "3d62d8d6473228e6ce34ef1acc1d5ca330d4a2e4ea70ac1f3a4d437947cf926e",
+    "calibration.csv": "752ae83c871395c2d574e2bea3da61db4782b494a785c9da02e1b112c50bf1c5",
+    "deletion.csv": "9a0ca13b57c331ec740625dd9f2a52c2f9c6d02004696ca2182c4cbf0e01283c",
+    "reader.csv": "da5e01a97aa9d4ee909c01b28116bbe8700b83f0bf5e0c59f4ab1e516dcc1970",
+    "half_boundary.csv": "c98f6626a6d90a3d356d0b7af1a568c5dd1a1ae4f90d4e09ccf90ea351b5ad50",
+    "all_read.csv": "3ee645aa2f5601cbeee22cba704646ec47cb44c0d0a5947a8e4163a27fd29bcf",
+    "gains.csv": "4c3ae88d01df8a5b88819fc697519a3289a28dc20c893fd3d48dad7fbb1c14d6"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "checks": 450,
+  "max_difference": 0.0,
+  "locked": "998e317fdb74a50d38884bb9a058251b501ebf0e3e678aa0c7cf9673364b386e",
+  "max_quota_error": 7.771561172376096e-16,
+  "backbones": 4,
+  "refits": 180,
+  "patients": 132,
+  "draws": 135,
+  "windows": 194,
+  "bootstrap": 4000,
+  "lock": "2e8531b02c595c08e59ec2b0529101d9999b75096873e5b0682a25329e7bd0d8",
+  "source": {
+    "freeze.py": "c3f65148f885aa4e64d67cdb5368d11a836996dd0d1d222b8a6d2314aaebfd60",
+    "wm_fit.py": "a47ec9997e17eec2982bbf1a382106c79f5b822adbf350652eeb6c3e0486e0a0",
+    "wm_circuit.py": "2c6f730d4684083e5fb8cfdb6c68ff4fba6c5fef8368d7b2419979ecc70f4894",
+    "wm_adapt.py": "d6206000792ce622513bc98edd810d73c9a94b9461c8ccc6117ab6ac189c9a19",
+    "metrics.py": "c0a356f34d996e64edd35afcda8f0bfcdbced98e86d063e5d564bcf740894410",
+    "world_compare.py": "8adca4065ca7672593c7a75e674351872d6c861e9add2d46e54d33a90133ee59"
+  },
+  "hashes": {
+    "folds.csv": "8acd71749c77f30d5c6229f6f2bf431a52355ffb1c4865f4bbe4c014d693e978",
+    "paired.csv": "0ec3d153db4996db478be90e946531a3067e266399b239c1e7a0c47ac6852522",
+    "simultaneous.csv": "b0653eb310d24167ce5aaefdcf51b7cb3b20f8db77bae67a0858d2c1526bdd24",
+    "deletion.csv": "58433420efbbe42e500e57d8871ab087d9137bcf69348f5671b00c20c809c168",
+    "gains.csv": "35d9beac0deb41f701bf70c2e86e44a6c2d8c99b4165c55717524b66bbfb1f40"
+  }
+}

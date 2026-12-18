@@ -243,3 +243,9 @@ CircuITS 预测电解质与未来血酮的联合分布，EDDI 在报告揭示前
 未知未来采血时间下的四轮探索。比较两阶段校准、预算门控和历史信息回退，分解 50% 预算时的正收益和损失。
 
 [实验报告](experiments/veriworld_nogp_20261218_v1/实验报告.md) · [配对比较](experiments/veriworld_nogp_20261218_v1/reliable/paired.csv) · [收益分解](experiments/veriworld_nogp_20261218_v1/diagnostic/switches.csv) · [复现说明](experiments/veriworld_nogp_20261218_v1/BUILD.md)
+
+## 2026-12-18 · VeriWorld 冻结主模型与三项 P0 实验
+
+在未知未来 BHB 采血时间、无 GP 的设定下，评价读报与估值模块，分解 50% 预算的差距，比较世界模型在共享读报器下的选读收益。
+
+[实验报告](experiments/veriworld_frozen_p0_20261218_v1/实验报告.md) · [消融结果](experiments/veriworld_frozen_p0_20261218_v1/results/ablation/paired.csv) · [半预算分析](experiments/veriworld_frozen_p0_20261218_v1/results/half/paired.csv) · [世界模型比较](experiments/veriworld_frozen_p0_20261218_v1/results/world/gains.csv) · [运行说明](experiments/veriworld_frozen_p0_20261218_v1/BUILD.md)
