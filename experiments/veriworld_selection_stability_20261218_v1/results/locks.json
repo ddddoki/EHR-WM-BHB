@@ -1,0 +1,80 @@
+{
+  "primary": "smooth",
+  "primary_budgets": [
+    10,
+    25,
+    50,
+    75
+  ],
+  "all_budgets": [
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60,
+    65,
+    70,
+    75
+  ],
+  "methods": [
+    "joint",
+    "smooth",
+    "reference",
+    "partial",
+    "batch_smooth",
+    "bagged",
+    "locked_joint"
+  ],
+  "controls": [
+    "VeriWorld",
+    "MTGP",
+    "time_seconds",
+    "direct_delta",
+    "V",
+    "MI",
+    "static_r",
+    "static_h",
+    "IQR",
+    "EHR",
+    "Health",
+    "CircuITS"
+  ],
+  "folds": [
+    {
+      "fold": 0,
+      "file_hash": "fea21c90d0a9b7b3d0c00ac6a3ee0f8fb52656a962c9b88414e443f1d7af3435",
+      "train_patients": 105,
+      "windows": 37
+    },
+    {
+      "fold": 1,
+      "file_hash": "50d2706ea193d6398c5595da31c61796a6625ef53fb1b09346680c277801595b",
+      "train_patients": 105,
+      "windows": 38
+    },
+    {
+      "fold": 2,
+      "file_hash": "177ef09add80c2e29400f9bc20c8da68c14675e6f4054709c7908016f0cdf8dc",
+      "train_patients": 106,
+      "windows": 38
+    },
+    {
+      "fold": 3,
+      "file_hash": "dd1bfa5c8c5a52cbd24ff8f7120c0c8853e15cf60e268faa67d03306f34e1e34",
+      "train_patients": 106,
+      "windows": 37
+    },
+    {
+      "fold": 4,
+      "file_hash": "bd912b4f20d2885b75391a8aa12a680aad745117383d5799a36a8739a13dc3e9",
+      "train_patients": 106,
+      "windows": 44
+    }
+  ]
+}

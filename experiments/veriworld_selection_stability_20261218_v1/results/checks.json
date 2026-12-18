@@ -1,0 +1,16 @@
+{
+  "windows": 194,
+  "patients": 132,
+  "draws": 135,
+  "report_groups": 148,
+  "multiplicity": [
+    0,
+    106,
+    38,
+    4
+  ],
+  "reproduction_error": 0.0,
+  "point_checks": 532,
+  "resamples": 4000,
+  "delete_one": 132
+}

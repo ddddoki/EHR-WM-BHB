@@ -1,0 +1,76 @@
+{
+  "folds": [
+    {
+      "fold": 0,
+      "file_hash": "655bdde2aa688309da7cd5d8f80afda1f6e3b500f815cf23fe151129e4f4aef2",
+      "v_error": 1.0408340855860843e-17
+    },
+    {
+      "fold": 1,
+      "file_hash": "256628f66ed184f9eda85fba4914a150209a46cc979100212857998243280f86",
+      "v_error": 2.7755575615628914e-17
+    },
+    {
+      "fold": 2,
+      "file_hash": "95802438d8ee256266ef07078d58daf34f70e8eb9394b98c8e0c860a24134d9a",
+      "v_error": 2.7755575615628914e-17
+    },
+    {
+      "fold": 3,
+      "file_hash": "95ea436a02d75b28038fae5fb38648f4f5fef339c35f62a57224008c25e20e80",
+      "v_error": 2.7755575615628914e-17
+    },
+    {
+      "fold": 4,
+      "file_hash": "076c9d12667f7e9b0c462dc18cf62bba0ee673539e12911f71815201ae74e9a8",
+      "v_error": 2.7755575615628914e-17
+    }
+  ],
+  "primary": "asymmetric",
+  "methods": [
+    "joint",
+    "asymmetric",
+    "empirical",
+    "simulated",
+    "conservative",
+    "screen",
+    "separate",
+    "locked_joint"
+  ],
+  "controls": [
+    "VeriWorld",
+    "MTGP",
+    "time_seconds",
+    "direct_delta",
+    "V",
+    "MI",
+    "static_r",
+    "static_h",
+    "IQR",
+    "EHR",
+    "Health",
+    "CircuITS"
+  ],
+  "primary_budgets": [
+    10,
+    25,
+    50,
+    75
+  ],
+  "all_budgets": [
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60,
+    65,
+    70,
+    75
+  ]
+}

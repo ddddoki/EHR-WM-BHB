@@ -213,3 +213,9 @@ CircuITS 预测电解质与未来血酮的联合分布，EDDI 在报告揭示前
 132 名既有患者的五折探索中，联合校准候选在四个预算下的收益点估计均超过上一轮 12 个对照。四档平均收益从 0.03732 提高至 0.05789。对各档最强对照的配对区间均跨零，在 132 次逐人删除检查中有 44 次仍同时领先。候选使用 MTGP 与实际采血时刻，经过三轮同队列探索选出。
 
 [实验报告](experiments/veriworld_nested_upgrade_20261218_v1/results/实验报告.md) · [对照图](experiments/veriworld_nested_upgrade_20261218_v1/results/upgrade.svg) · [配对区间](experiments/veriworld_nested_upgrade_20261218_v1/results/results4/hurdles.csv) · [删除检查](experiments/veriworld_nested_upgrade_20261218_v1/results/deletions.csv) · [复现代码](experiments/veriworld_nested_upgrade_20261218_v1/code)
+
+## 2026-12-18 · BHB 多预算排序稳定性与负收益筛查
+
+在既有 132 名患者上复评 11 个变体。上一版在原四档均领先 12 个历史对照，在 14 档中领先 12 档。负收益筛查在 50% 预算增加收益 0.00152，在 75% 减少 0.00102。逐患者删除、同报告共享决策和配对区间均提示优势有限。保留上一版作后续验证候选。
+
+[实验报告](experiments/veriworld_selection_stability_20261218_v1/results/实验报告.md) · [对照图](experiments/veriworld_selection_stability_20261218_v1/results/stability.svg) · [配对区间](experiments/veriworld_selection_stability_20261218_v1/results/risk_budgets.csv) · [收益分解](experiments/veriworld_selection_stability_20261218_v1/results/risk_accounting.csv) · [复现代码](experiments/veriworld_selection_stability_20261218_v1/code)
