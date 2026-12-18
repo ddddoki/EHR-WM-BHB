@@ -1,0 +1,143 @@
+{
+  "primary": "margin",
+  "second_lock": "bed1153d433cc6fb86949b40395103664981eae4d9cb4f14e518e3c414193735",
+  "control_families": {
+    "margin": [
+      "no_sim",
+      "no_mag",
+      "no_direction",
+      "stage1",
+      "direct",
+      "fixed",
+      "mean",
+      "ungated"
+    ],
+    "precision": [
+      "no_sim",
+      "no_mag",
+      "no_direction",
+      "stage1",
+      "direct",
+      "fixed",
+      "mean",
+      "ungated"
+    ],
+    "signal": [
+      "no_sim",
+      "no_mag",
+      "no_direction",
+      "stage1",
+      "direct",
+      "fixed",
+      "mean",
+      "ungated"
+    ],
+    "agreement": [
+      "no_sim",
+      "no_mag",
+      "no_direction",
+      "stage1",
+      "direct",
+      "fixed",
+      "mean",
+      "ungated"
+    ]
+  },
+  "budgets": [
+    0.1,
+    0.25,
+    0.5,
+    0.75
+  ],
+  "first_lock": "a909f7d31fa76017617776f48d3b35eb8753bbe0f734ed6ebbb6e456714e7414",
+  "source": {
+    "reliability.py": "a96d9fdf35fd19faf60a89fe7c1fd9c9f3730977e8c81ab1f55d93047831196e",
+    "evaluate.py": "f87272784e03b19b1586597fe4ad2190387d527e7fce82bf33881d42a403d776",
+    "replay3.py": "eb1d7ddf7aaf070d95ed271834402d080b32dd8f7b0627badf32b2e529d5fdb8"
+  },
+  "folds": [
+    {
+      "fold": 0,
+      "seal": "534783dfcc611f5184e1d8449868c8eef9b14f1129000eed05d84f52ba35e690"
+    },
+    {
+      "fold": 1,
+      "seal": "809e65ca023604293496e8f72a8a262721135223f22faab7584c602d17940ba6"
+    },
+    {
+      "fold": 2,
+      "seal": "0b9aebb8d45b439f04a05c91c90513263c2a8782c0a487b05c240fa30193839f"
+    },
+    {
+      "fold": 3,
+      "seal": "22fce11065ef58e78234ebc702d98a68741c7dfe84acbfd58a56512f6d630cee"
+    },
+    {
+      "fold": 4,
+      "seal": "ebe76e3b4b89007436e0f4b899d9da668d5f06430ce7187d9d88bf95b2ce3e62"
+    }
+  ],
+  "policies": [
+    "margin",
+    "margin_no_sim",
+    "margin_ungated",
+    "margin_fixed",
+    "margin_mean",
+    "margin_fixed_reliability",
+    "margin_neither",
+    "margin_half",
+    "precision",
+    "precision_no_sim",
+    "precision_ungated",
+    "precision_fixed",
+    "precision_mean",
+    "precision_fixed_reliability",
+    "precision_neither",
+    "precision_half",
+    "signal",
+    "signal_no_sim",
+    "signal_ungated",
+    "signal_fixed",
+    "signal_mean",
+    "signal_fixed_reliability",
+    "signal_neither",
+    "signal_half",
+    "agreement",
+    "agreement_no_sim",
+    "agreement_ungated",
+    "agreement_fixed",
+    "agreement_mean",
+    "agreement_fixed_reliability",
+    "agreement_neither",
+    "agreement_half",
+    "margin_no_mag",
+    "precision_no_mag",
+    "signal_no_mag",
+    "agreement_no_mag",
+    "margin_no_direction",
+    "precision_no_direction",
+    "signal_no_direction",
+    "agreement_no_direction",
+    "margin_stage1",
+    "precision_stage1",
+    "signal_stage1",
+    "agreement_stage1",
+    "margin_direct",
+    "precision_direct",
+    "signal_direct",
+    "agreement_direct",
+    "joint",
+    "moments_no_gp",
+    "admission_no_gp",
+    "ensemble_no_gp",
+    "ensemble_tilt_no_gp",
+    "joint_fixed",
+    "joint_no_sim",
+    "moments_neither",
+    "admission_neither",
+    "ensemble_neither",
+    "ensemble_tilt_neither",
+    "V_only",
+    "MI_only"
+  ]
+}

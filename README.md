@@ -237,3 +237,9 @@ CircuITS 预测电解质与未来血酮的联合分布，EDDI 在报告揭示前
 比较模拟估值校准、向前积分的 GP、预算入选策略与对应消融。包含配对区间、患者删除敏感性以及表现更好的简单排序对照。
 
 [实验报告](experiments/veriworld_p02_blind_20261218_v1/实验报告.md) · [配对比较](experiments/veriworld_p02_blind_20261218_v1/membership/paired.csv) · [估值误差](experiments/veriworld_p02_blind_20261218_v1/membership/calibration.csv) · [复现说明](experiments/veriworld_p02_blind_20261218_v1/BUILD.md)
+
+## 2026-12-18 · VeriWorld 无 GP 的两阶段模拟估值和预算门控
+
+未知未来采血时间下的四轮探索。比较两阶段校准、预算门控和历史信息回退，分解 50% 预算时的正收益和损失。
+
+[实验报告](experiments/veriworld_nogp_20261218_v1/实验报告.md) · [配对比较](experiments/veriworld_nogp_20261218_v1/reliable/paired.csv) · [收益分解](experiments/veriworld_nogp_20261218_v1/diagnostic/switches.csv) · [复现说明](experiments/veriworld_nogp_20261218_v1/BUILD.md)

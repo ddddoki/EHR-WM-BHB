@@ -1,0 +1,19 @@
+{
+  "locks": "bed1153d433cc6fb86949b40395103664981eae4d9cb4f14e518e3c414193735",
+  "checks": 840,
+  "max_err": 0.0,
+  "max_budget_err": 4.440892098500626e-16,
+  "patients": 132,
+  "draws": 135,
+  "windows": 194,
+  "replicates": 4000,
+  "policies": 67,
+  "hashes": {
+    "summary.csv": "e5c697364b20cc62eb5f96e35a565766902d0ba240ca817c9b8b4682fd849b8a",
+    "paired.csv": "86d227107048dd081273e5a4a55e1fa618269cc76df038a0b2a49ed651407cd8",
+    "folds.csv": "22ed0b9021c02f5a61efc690839c8b73fc1d346b90e05fb7bd5b385891d7b4ba",
+    "gains.csv": "0842a2bd4f79adc6063c814e107e927796c20d064ac3ed9a4c280b56fbcf81a7",
+    "simultaneous.csv": "dfd0eeb1fde635f078b3a73b5dbb10245214cef17de0f98531f203bfa390a008",
+    "deletion.csv": "fa738ee8ed406303b1ac5ae973afd2a5e2530c2d811e1a925150f41eb9f22720"
+  }
+}

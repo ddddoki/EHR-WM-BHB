@@ -1,0 +1,9 @@
+{
+  "max_err": 3.122502256758253e-17,
+  "checks": 240,
+  "script": "832e4ccee1b539394f8c2dbf030a91462cd6662e554c29db134c504522bc4d21",
+  "lock": "26f9d6af665fad1608ad50f9e588c16a50843e0d53e57da33490aae439e8d632",
+  "hashes": {
+    "switches.csv": "fd21f111ef648f0213b207346615291a9534aa9635b8d94b72c0c47233b48a21"
+  }
+}

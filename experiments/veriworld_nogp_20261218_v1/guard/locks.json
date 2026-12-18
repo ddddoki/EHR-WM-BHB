@@ -1,0 +1,98 @@
+{
+  "primary": "floor",
+  "second_lock": "26f9d6af665fad1608ad50f9e588c16a50843e0d53e57da33490aae439e8d632",
+  "diagnostic": "66874c620e1ff37ed8d609790990f2feb30e29c12c6f29fbfb1af0cc4a881542",
+  "control_families": {
+    "floor": [
+      "no_sim",
+      "fixed",
+      "no_mag",
+      "no_direction",
+      "stage1",
+      "direct",
+      "unprotected",
+      "linear"
+    ],
+    "partial": [
+      "no_sim",
+      "fixed",
+      "no_mag",
+      "no_direction",
+      "stage1",
+      "direct",
+      "unprotected",
+      "linear"
+    ]
+  },
+  "budgets": [
+    0.1,
+    0.25,
+    0.5,
+    0.75
+  ],
+  "first_lock": "a909f7d31fa76017617776f48d3b35eb8753bbe0f734ed6ebbb6e456714e7414",
+  "source": {
+    "downside.py": "9fb458b1b7f10102973caac513bd59a30a421b34576f3bd26c8b872d27cbccc8",
+    "evaluate.py": "f87272784e03b19b1586597fe4ad2190387d527e7fce82bf33881d42a403d776",
+    "replay4.py": "45e704372a844cd031fb5d4af6d0e5001e1bdf5bfe5e8743b6c93439618ede82"
+  },
+  "folds": [
+    {
+      "fold": 0,
+      "seal": "af0b0751308322f831335fb8f8c5268f9fff941c16ed76fbd2c822861f67ba9a"
+    },
+    {
+      "fold": 1,
+      "seal": "14d42195de66cfed747983c77ddb6f9bac73d44f2c36f11c1221f446bd711318"
+    },
+    {
+      "fold": 2,
+      "seal": "04479c5bfbc07f3bead7f8e85c55f2e96d9de03e4ca1f774667d52d45ad94690"
+    },
+    {
+      "fold": 3,
+      "seal": "7eac32730681b8eca0aaa271212d42f8ddf1fb527cc6f591fc9a8f754c603152"
+    },
+    {
+      "fold": 4,
+      "seal": "ae10f7762051f4a0360d3a5b499ec32324eda102fe66c616099348030f7b5b73"
+    }
+  ],
+  "policies": [
+    "floor",
+    "floor_no_sim",
+    "floor_fixed",
+    "floor_mean",
+    "floor_linear",
+    "floor_unprotected",
+    "floor_neither",
+    "partial",
+    "partial_no_sim",
+    "partial_fixed",
+    "partial_mean",
+    "partial_linear",
+    "partial_unprotected",
+    "partial_neither",
+    "floor_no_mag",
+    "partial_no_mag",
+    "floor_no_direction",
+    "partial_no_direction",
+    "floor_stage1",
+    "partial_stage1",
+    "floor_direct",
+    "partial_direct",
+    "joint",
+    "moments_no_gp",
+    "admission_no_gp",
+    "ensemble_no_gp",
+    "ensemble_tilt_no_gp",
+    "joint_fixed",
+    "joint_no_sim",
+    "moments_neither",
+    "admission_neither",
+    "ensemble_neither",
+    "ensemble_tilt_neither",
+    "V_only",
+    "MI_only"
+  ]
+}

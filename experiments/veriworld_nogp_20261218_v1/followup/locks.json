@@ -1,0 +1,278 @@
+{
+  "primary": "support",
+  "control_families": {
+    "support": [
+      "no_sim",
+      "direct",
+      "no_mag",
+      "no_direction",
+      "stage1",
+      "fixed",
+      "mean",
+      "opt_fixed"
+    ],
+    "learned": [
+      "no_sim",
+      "direct",
+      "no_mag",
+      "no_direction",
+      "stage1",
+      "fixed",
+      "mean",
+      "opt_fixed"
+    ],
+    "stabilized": [
+      "no_sim",
+      "direct",
+      "no_mag",
+      "no_direction",
+      "stage1",
+      "fixed",
+      "mean",
+      "opt_fixed"
+    ],
+    "root": [
+      "no_sim",
+      "direct",
+      "no_mag",
+      "no_direction",
+      "stage1",
+      "fixed",
+      "mean",
+      "opt_fixed"
+    ]
+  },
+  "budgets": [
+    0.1,
+    0.25,
+    0.5,
+    0.75
+  ],
+  "first_lock": "a909f7d31fa76017617776f48d3b35eb8753bbe0f734ed6ebbb6e456714e7414",
+  "source": {
+    "coupled.py": "ffbb35fcacd2eb3250ca41d417f560c6acf006c338c5ba705887f08ccdcf2ed9",
+    "evaluate.py": "f87272784e03b19b1586597fe4ad2190387d527e7fce82bf33881d42a403d776",
+    "follow.py": "f9b92f8bb2ccb49c2acc80d8bd3833e48306af7ce6945e52a603daa772efec1b"
+  },
+  "folds": [
+    {
+      "fold": 0,
+      "seal": "b1b3031c730cff5040ef8a77e072f321175fa5c26e2b16094255a5e665990cf5",
+      "eta": {
+        "support": [
+          0.10229492145314169,
+          0.10061441969404514,
+          -0.11584744040793982,
+          -0.27438558030595483
+        ],
+        "learned": [
+          0.15884427570771342,
+          0.20153589450451004,
+          0.03409838896436324,
+          -0.08755009364754858
+        ],
+        "stabilized": [
+          0.10229492145314169,
+          0.10061441969404514,
+          -0.11584744040793982,
+          -0.27438558030595483
+        ],
+        "root": [
+          0.10229492145314169,
+          0.10061441969404514,
+          -0.11584744040793982,
+          -0.27438558030595483
+        ]
+      }
+    },
+    {
+      "fold": 1,
+      "seal": "29ce2b1359706aa4a642a6304ef993f5288caedadfae553159a1867f37541e54",
+      "eta": {
+        "support": [
+          0.0962157263159539,
+          0.08794942982490396,
+          -0.13273409356679472,
+          -0.28705057017509605
+        ],
+        "learned": [
+          0.04873480538501701,
+          0.1718158681033439,
+          -0.041428118165184574,
+          -0.019581054164424676
+        ],
+        "stabilized": [
+          0.0962157263159539,
+          0.08794942982490396,
+          -0.13273409356679472,
+          -0.28705057017509605
+        ],
+        "root": [
+          0.0962157263159539,
+          0.08794942982490396,
+          -0.13273409356679472,
+          -0.28705057017509605
+        ]
+      }
+    },
+    {
+      "fold": 2,
+      "seal": "05fdfe6a36f72e5f75eb7e0387f3f3b29e153f2e79fdd7bb88f9f26bf3beff8a",
+      "eta": {
+        "support": [
+          0.10547959841725417,
+          0.10724916336927948,
+          -0.10700111550762736,
+          -0.2677508366307205
+        ],
+        "learned": [
+          0.131655512429124,
+          0.06926407887238657,
+          0.0885402377138635,
+          0.036916582898022354
+        ],
+        "stabilized": [
+          0.10547959841725417,
+          0.10724916336927948,
+          -0.10700111550762736,
+          -0.2677508366307205
+        ],
+        "root": [
+          0.10547959841725417,
+          0.10724916336927948,
+          -0.10700111550762736,
+          -0.2677508366307205
+        ]
+      }
+    },
+    {
+      "fold": 3,
+      "seal": "d998e30ca85229459d1e4d41cdd9dca37c30b5302d6ac2d7aaf9b797f9f8fa6c",
+      "eta": {
+        "support": [
+          0.09627406344885936,
+          0.08807096551845695,
+          -0.13257204597539074,
+          -0.28692903448154305
+        ],
+        "learned": [
+          0.22796481703940177,
+          0.1791259518136588,
+          -0.07495283573567472,
+          -0.05950152323799033
+        ],
+        "stabilized": [
+          0.09627406344885936,
+          0.08807096551845695,
+          -0.13257204597539074,
+          -0.28692903448154305
+        ],
+        "root": [
+          0.09627406344885936,
+          0.08807096551845695,
+          -0.13257204597539074,
+          -0.28692903448154305
+        ]
+      }
+    },
+    {
+      "fold": 4,
+      "seal": "23af4d8a6ada74b872502cec6ebcb51d98b34ce9eb71debd836c49a291a3c1fd",
+      "eta": {
+        "support": [
+          0.0976794529109467,
+          0.09099886023113897,
+          -0.12866818635848137,
+          -0.28400113976886104
+        ],
+        "learned": [
+          0.28285140625808125,
+          0.30028323628660375,
+          -0.003247627628685001,
+          -0.052351316052101596
+        ],
+        "stabilized": [
+          0.0976794529109467,
+          0.09099886023113897,
+          -0.12866818635848137,
+          -0.28400113976886104
+        ],
+        "root": [
+          0.0976794529109467,
+          0.09099886023113897,
+          -0.12866818635848137,
+          -0.28400113976886104
+        ]
+      }
+    }
+  ],
+  "policies": [
+    "support",
+    "support_no_sim",
+    "support_direct",
+    "support_no_mag",
+    "support_no_direction",
+    "support_stage1",
+    "support_raw",
+    "support_fixed",
+    "support_mean",
+    "support_opt_fixed",
+    "support_neither",
+    "support_linear",
+    "learned",
+    "learned_no_sim",
+    "learned_direct",
+    "learned_no_mag",
+    "learned_no_direction",
+    "learned_stage1",
+    "learned_raw",
+    "learned_fixed",
+    "learned_mean",
+    "learned_opt_fixed",
+    "learned_neither",
+    "learned_linear",
+    "learned_shared_no_sim",
+    "learned_shared_direct",
+    "learned_shared_no_mag",
+    "learned_shared_no_direction",
+    "learned_shared_stage1",
+    "learned_shared_raw",
+    "stabilized",
+    "stabilized_no_sim",
+    "stabilized_direct",
+    "stabilized_no_mag",
+    "stabilized_no_direction",
+    "stabilized_stage1",
+    "stabilized_raw",
+    "stabilized_fixed",
+    "stabilized_mean",
+    "stabilized_opt_fixed",
+    "stabilized_neither",
+    "stabilized_linear",
+    "root",
+    "root_no_sim",
+    "root_direct",
+    "root_no_mag",
+    "root_no_direction",
+    "root_stage1",
+    "root_raw",
+    "root_fixed",
+    "root_mean",
+    "root_opt_fixed",
+    "root_neither",
+    "root_linear",
+    "joint",
+    "moments_no_gp",
+    "admission_no_gp",
+    "ensemble_no_gp",
+    "ensemble_tilt_no_gp",
+    "joint_fixed",
+    "joint_no_sim",
+    "moments_neither",
+    "admission_neither",
+    "ensemble_neither",
+    "ensemble_tilt_neither",
+    "V_only",
+    "MI_only"
+  ]
+}
