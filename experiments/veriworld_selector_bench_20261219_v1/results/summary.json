@@ -1,0 +1,30 @@
+{
+  "cohort": [
+    132,
+    135,
+    194
+  ],
+  "budgets": [
+    "10",
+    "25",
+    "50",
+    "75",
+    "mean"
+  ],
+  "replicates": 4000,
+  "controls": 11,
+  "verified_aggregates": 270,
+  "max_error": 6.246612713243857e-19,
+  "max_quota_error": 7.771561172376096e-16,
+  "hidden": 1.343212967476738,
+  "all_read": 1.2246880149510266,
+  "peak_MiB": 39,
+  "seconds": 19.1,
+  "lock": "2e8531b02c595c08e59ec2b0529101d9999b75096873e5b0682a25329e7bd0d8",
+  "world": "998e317fdb74a50d38884bb9a058251b501ebf0e3e678aa0c7cf9673364b386e",
+  "hashes": {
+    "gains.csv": "d59ff6f380481bab3a6779bdfd14e98232243b9f4497411a437f5fca9050bfb9",
+    "paired.csv": "72dccc782c69b65d89292d3e798eb603ee2a987ab066d737094b186e0d3defcd",
+    "run.py": "014cb49f95c6e74c171acf18b814d8bb66f238f888830b5e1dbd2c4accab1e3b"
+  }
+}

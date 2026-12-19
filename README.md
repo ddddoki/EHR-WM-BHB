@@ -249,3 +249,9 @@ CircuITS 预测电解质与未来血酮的联合分布，EDDI 在报告揭示前
 在未知未来 BHB 采血时间、无 GP 的设定下，评价读报与估值模块，分解 50% 预算的差距，比较世界模型在共享读报器下的选读收益。
 
 [实验报告](experiments/veriworld_frozen_p0_20261218_v1/实验报告.md) · [消融结果](experiments/veriworld_frozen_p0_20261218_v1/results/ablation/paired.csv) · [半预算分析](experiments/veriworld_frozen_p0_20261218_v1/results/half/paired.csv) · [世界模型比较](experiments/veriworld_frozen_p0_20261218_v1/results/world/gains.csv) · [运行说明](experiments/veriworld_frozen_p0_20261218_v1/BUILD.md)
+
+## 2026-12-19 · VeriWorld 读前选择策略与直接回归基线
+
+在未知未来采血时间的 BHB 配对回放中，新增岭回归、k 近邻和高斯核岭回归，比较 12 种策略的四档预算表现。
+
+[实验报告](experiments/veriworld_selector_bench_20261219_v1/results/实验报告.md) · [对比图](experiments/veriworld_selector_bench_20261219_v1/results/comparison.png) · [预算收益](experiments/veriworld_selector_bench_20261219_v1/results/gains.csv) · [配对结果](experiments/veriworld_selector_bench_20261219_v1/results/paired.csv) · [运行说明](experiments/veriworld_selector_bench_20261219_v1/BUILD.md)
