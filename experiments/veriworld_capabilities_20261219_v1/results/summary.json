@@ -1,0 +1,34 @@
+{
+  "patients": 132,
+  "draws": 135,
+  "windows": 194,
+  "outer_folds": 5,
+  "replicates": 4000,
+  "refit_seeds": [
+    1204,
+    4921,
+    7351
+  ],
+  "models": [
+    "EHR",
+    "Health",
+    "CircuITS"
+  ],
+  "n_fits": 45,
+  "checked": 378,
+  "max_abs_error": 2.220446049250313e-16,
+  "max_value_error": {
+    "EHR-WM_raw": 0.0,
+    "Health-WM_raw": 0.0,
+    "CircuITS_raw": 0.0
+  },
+  "primary_lock": "2e8531b02c595c08e59ec2b0529101d9999b75096873e5b0682a25329e7bd0d8",
+  "world_lock": "998e317fdb74a50d38884bb9a058251b501ebf0e3e678aa0c7cf9673364b386e",
+  "scoring_seconds": 1.15,
+  "peak_MiB": 39,
+  "hashes": {
+    "capabilities.csv": "11fe95b7b78261726b70e3652c25587c2bd02c67ff413cff7ddcc80d4b19557f",
+    "native.py": "600f2a529f6396386a96239613085d4f11f9e0dc5242d5d36d28fb3c80c26356",
+    "score.py": "e50da855821ae9a0c63f3d6f929b88927b1e9b976b83b12b2770464ed8d1d90b"
+  }
+}

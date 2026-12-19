@@ -255,3 +255,9 @@ CircuITS 预测电解质与未来血酮的联合分布，EDDI 在报告揭示前
 在未知未来采血时间的 BHB 配对回放中，新增岭回归、k 近邻和高斯核岭回归，比较 12 种策略的四档预算表现。
 
 [实验报告](experiments/veriworld_selector_bench_20261219_v1/results/实验报告.md) · [对比图](experiments/veriworld_selector_bench_20261219_v1/results/comparison.png) · [预算收益](experiments/veriworld_selector_bench_20261219_v1/results/gains.csv) · [配对结果](experiments/veriworld_selector_bench_20261219_v1/results/paired.csv) · [运行说明](experiments/veriworld_selector_bench_20261219_v1/BUILD.md)
+
+## 2026-12-19 · VeriWorld 三种能力的配对比较
+
+在相同的五折患者划分上重新拟合三种外部 BHB 读报器，分别核对各自的全读收益以及 12 种策略在共同读报器上的估值和预算排序。
+
+[实验报告](experiments/veriworld_capabilities_20261219_v1/results/实验报告.md) · [对比表](experiments/veriworld_capabilities_20261219_v1/results/table.png) · [数据](experiments/veriworld_capabilities_20261219_v1/results/table.csv) · [统计量和配对区间](experiments/veriworld_capabilities_20261219_v1/results/capabilities.csv) · [复现说明](experiments/veriworld_capabilities_20261219_v1/BUILD.md)
